@@ -1,0 +1,92 @@
+// SPDX-License-Identifier: CC-BY-4.0
+
+syntax = "proto3";
+
+package pushservice.device.v1;
+
+option java_package = "dev.pushservice.protocol.v1";
+option java_multiple_files = true;
+
+message ClientFrame {
+  oneof payload {
+    Hello hello = 1;
+    Authenticate authenticate = 2;
+    Ack ack = 3;
+    DeliveryEvent delivery_event = 4;
+    Pong pong = 5;
+  }
+}
+
+message Hello {
+  string installation_id = 1;
+  uint32 protocol_version = 2;
+  string device_id = 3;
+}
+
+message ServerFrame {
+  oneof payload {
+    Challenge challenge = 1;
+    Connected connected = 2;
+    PushMessage push_message = 3;
+    Ping ping = 4;
+    ProtocolError error = 5;
+  }
+}
+
+message Challenge {
+  bytes nonce = 1;
+  int64 expires_at_ms = 2;
+}
+
+message Authenticate {
+  string installation_id = 1;
+  bytes nonce = 2;
+  bytes signature = 3;
+  uint64 last_acked_sequence = 4;
+  uint32 protocol_version = 5;
+  string device_id = 6;
+}
+
+message Connected {
+  string session_id = 1;
+  int64 heartbeat_interval_ms = 2;
+  int64 heartbeat_min_interval_ms = 3;
+  int64 heartbeat_max_interval_ms = 4;
+  int64 heartbeat_recommended_interval_ms = 5;
+  uint32 heartbeat_policy_version = 6;
+}
+
+message PushMessage {
+  string message_id = 1;
+  uint64 sequence = 2;
+  int64 expires_at_ms = 3;
+  string collapse_key = 4;
+  bytes payload = 5;
+  string installation_id = 6;
+  string priority = 7;
+}
+
+message Ack {
+  string message_id = 1;
+  uint64 sequence = 2;
+  string installation_id = 3;
+}
+
+message DeliveryEvent {
+  string message_id = 1;
+  enum Type {
+    TYPE_UNSPECIFIED = 0;
+    DISPLAYED = 1;
+    OPENED = 2;
+  }
+  Type type = 2;
+  int64 occurred_at_ms = 3;
+}
+
+message Ping { uint64 id = 1; }
+message Pong { uint64 id = 1; }
+
+message ProtocolError {
+  string code = 1;
+  string message = 2;
+}

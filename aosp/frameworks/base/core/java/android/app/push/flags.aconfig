@@ -1,0 +1,12 @@
+// SPDX-License-Identifier: Apache-2.0
+
+package: "android.app.push.flags"
+container: "system"
+
+flag {
+    name: "system_push_api"
+    is_exported: true
+    namespace: "system_push"
+    description: "Guards the public System Push application API"
+    bug: "0"
+}

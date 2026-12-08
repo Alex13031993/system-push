@@ -1,0 +1,12 @@
+- name: Inspect host and resource ownership without writes
+  become: true
+  ansible.builtin.script:
+    cmd: >-
+      recovery_guard.py preflight {{ expected_hostname | quote }} {{ expected_machine_id | quote }}
+      {{ release_sha | quote }} {{ min_available_memory_mb | int }} {{ min_available_disk_bytes | int }}
+      {{ (preserved_containers | to_json) | quote }} {{ (preserved_services | to_json) | quote }} {{ recovery_subnet | quote }}
+  register: recovery_preflight
+  changed_when: false
+- name: Retain preservation baseline
+  ansible.builtin.set_fact:
+    preservation_before: "{{ recovery_preflight.stdout | from_json }}"

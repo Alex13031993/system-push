@@ -1,0 +1,27 @@
+# Copy OUTSIDE Git. Values below intentionally fail deployment validation.
+expected_hostname: REQUIRED_EXPECTED_HOSTNAME
+# Obtain by an independently approved operator inspection, not from this repository.
+expected_machine_id: REQUIRED
+# Exact names of existing RustDesk containers; fail closed until supplied.
+preserved_containers: []
+preserved_services: [REQUIRED_PRESERVED_SERVICE]
+release_sha: REQUIRED_40_HEX_COMMIT
+source_archive: /absolute/private/release/source.tar
+source_archive_sha256: REQUIRED
+image_archive: /absolute/private/release/images.tar
+image_archive_sha256: REQUIRED
+# Docker image IDs, not mutable tags. All four must be contained in images.tar.
+app_image: sha256:REQUIRED
+postgres_image: sha256:REQUIRED
+nats_image: sha256:REQUIRED
+caddy_image: sha256:REQUIRED
+# Record resolved builder/runtime FROM identities in the private release record.
+base_image_identities: []
+secret_file: /absolute/private/recovery.env
+min_available_memory_mb: 2304
+min_available_disk_bytes: 16106127360
+
+# Select only after operator route/network inspection. No default is safe for every VPS.
+recovery_subnet: REQUIRED_PRIVATE_IPV4_CIDR
+# Explicit synthetic writes only during separately authorized remote verification.
+run_synthetic_flow: false

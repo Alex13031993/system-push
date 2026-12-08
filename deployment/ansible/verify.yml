@@ -1,0 +1,7 @@
+- name: Verify recovery without claiming runtime acceptance
+  hosts: recovery
+  gather_facts: false
+  tasks:
+    - ansible.builtin.import_tasks: operator-checks.yml
+    - ansible.builtin.import_tasks: common.yml
+    - ansible.builtin.import_tasks: verify-tasks.yml

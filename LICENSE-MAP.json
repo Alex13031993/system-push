@@ -1,0 +1,2165 @@
+{
+  "scope": "Owner-designated originals; new synthetic public test vector explicitly authorized; original upstream/file-local terms prevail; no title warranty",
+  "files": [
+    {
+      "path": ".gitignore",
+      "license": "Apache-2.0",
+      "sha256": "f1ccb44a8debac43a1bbcf2f457c779d764fb59eee8546af1923447aebdb5894"
+    },
+    {
+      "path": ".gitignore.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "ARCHITECTURE.md",
+      "license": "CC-BY-4.0 --",
+      "sha256": "8604aae174277196eaa5b91fc25da31b509cff8ffcf09167a0ec0e798666db1b"
+    },
+    {
+      "path": "BUILD.md",
+      "license": "CC-BY-4.0 --",
+      "sha256": "83aa8b132f91450cd4c639b9a049dce0d3f396cf137b74ebf939ae1d990e74e3"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "license": "CC-BY-4.0 --",
+      "sha256": "17a2a5529272951aec4163058af689c3e393d4f121db912f71ea0cf4cf8be576"
+    },
+    {
+      "path": "CONTRIBUTION-POLICY-DRAFT.md",
+      "license": "CC-BY-4.0 --",
+      "sha256": "e553d68629def9bc6022d85795892806e3a13921c2b370ed2652d535c7ba72ce"
+    },
+    {
+      "path": "DEPENDENCY-LICENSES.json",
+      "license": "CC-BY-4.0",
+      "sha256": "b14f38f37e9596c4a227b7ce5d7b1a6338f30a226fafeedff6af6dca184c0d13"
+    },
+    {
+      "path": "DEPENDENCY-LICENSES.json.license",
+      "license": "CC-BY-4.0",
+      "sha256": "e05d77c17bc4fdd0331eda8aeee74225e706a43fcf3226c207df2b136a157113"
+    },
+    {
+      "path": "DEPLOYMENT.md",
+      "license": "CC-BY-4.0 --",
+      "sha256": "39ff3d61fdfdbcab7f46db1d5d80c16a02c8eb0ebd20e9f3f78a81430a4f675e"
+    },
+    {
+      "path": "Dockerfile",
+      "license": "Apache-2.0",
+      "sha256": "2cc15365e56f770e3cc0780bf7f98c72c9c49ab38ff0810410b634fcabe4b473"
+    },
+    {
+      "path": "Dockerfile.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "INTEGRATION.md",
+      "license": "CC-BY-4.0 --",
+      "sha256": "adf7c574eb15b8406dba9e8fd94ae0254929bd54247062dd78c079b923670ce0"
+    },
+    {
+      "path": "LICENSE-COMPATIBILITY.md",
+      "license": "CC-BY-4.0 --",
+      "sha256": "7231ca6f7fe7d96c961eec1443c196372dde566824b5e132c6941c3def78b7b6"
+    },
+    {
+      "path": "LICENSE-MAP.json.license",
+      "license": "CC-BY-4.0",
+      "sha256": "e05d77c17bc4fdd0331eda8aeee74225e706a43fcf3226c207df2b136a157113"
+    },
+    {
+      "path": "LICENSE.md",
+      "license": "CC-BY-4.0 --",
+      "sha256": "aeb888807fb532eb88f068a7cfa0a1cbe19bb366480dc099a38997958f3ca01a"
+    },
+    {
+      "path": "LICENSES/AGPL-3.0-only.txt",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+    },
+    {
+      "path": "LICENSES/Apache-2.0.txt",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "LICENSES/CC-BY-4.0.txt",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "LICENSING.md",
+      "license": "CC-BY-4.0 --",
+      "sha256": "075bb8d44ca1feea7a01bcecf8c78476fbd6780cf3099483f8d4d110d5bbfea9"
+    },
+    {
+      "path": "LIMITATIONS.md",
+      "license": "CC-BY-4.0 --",
+      "sha256": "57ecfed6cff94d55d8ff43d0473863e43107330a27129d2f7cfdd4508f4f5c2b"
+    },
+    {
+      "path": "NOTICE",
+      "license": "CC-BY-4.0",
+      "sha256": "a592a9ded7a26ca014f23c4758fe34be69906833f7179ff1d0cd8cf7135063b9"
+    },
+    {
+      "path": "NOTICE.license",
+      "license": "CC-BY-4.0",
+      "sha256": "35b3383ab277d509f38747056deab3c8eb1e67dcc54ffb216ad63db078cbee61"
+    },
+    {
+      "path": "PROTOCOL.md",
+      "license": "CC-BY-4.0 --",
+      "sha256": "38c62ec6cd6c5508ea2c2f73bb343f941d01d8077306b86bb9ac132c2dcc5994"
+    },
+    {
+      "path": "README.md",
+      "license": "CC-BY-4.0 --",
+      "sha256": "809c3b6b61611e616b651fd430dd4f10b0b9b74d96fc1505df31533117cee3dd"
+    },
+    {
+      "path": "README.ru.md",
+      "license": "CC-BY-4.0 --",
+      "sha256": "3cef5a068bdfba08f3a8fb300f78a762331bb484707c050d8e9b67fc7f448413"
+    },
+    {
+      "path": "SBOM.cdx.json",
+      "license": "CC-BY-4.0",
+      "sha256": "10083dc8e596f6eb7daa5ffd4cbbc97f41f2914bb57291ca6468d35792c67188"
+    },
+    {
+      "path": "SBOM.cdx.json.license",
+      "license": "CC-BY-4.0",
+      "sha256": "e05d77c17bc4fdd0331eda8aeee74225e706a43fcf3226c207df2b136a157113"
+    },
+    {
+      "path": "SECURITY.md",
+      "license": "CC-BY-4.0 --",
+      "sha256": "2dfe7c8e646eb09e5027120d6a86802412748148d4c397d0f5812ace4ac81598"
+    },
+    {
+      "path": "STATUS.md",
+      "license": "CC-BY-4.0 --",
+      "sha256": "66a01f7d35526765c2c6b9e8eb37f4a472a4b1d3b5affa975ea4c986cebc75c8"
+    },
+    {
+      "path": "TESTING.md",
+      "license": "CC-BY-4.0 --",
+      "sha256": "c21e69ef10f1cabca4f89bedcdb306e6558645ba60676129067e130935dd61f9"
+    },
+    {
+      "path": "THIRD_PARTY.md",
+      "license": "CC-BY-4.0 --",
+      "sha256": "7126c502115eff8d4f29ed45b57e164b1022c5896420ddcfa1a6df0de5696503"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "license": "CC-BY-4.0 --",
+      "sha256": "b1d89df1f7abdc0578f796db5d62467d5127bb0dd17fc90c053d4491e0a13420"
+    },
+    {
+      "path": "aosp/README.md",
+      "license": "CC-BY-4.0 --",
+      "sha256": "a40ed7b47db27398eeebd6e5ccd33ca75105b01ea4329afcd5d8a8c5c1f9d951"
+    },
+    {
+      "path": "aosp/adapter-contract/build.gradle",
+      "license": "Apache-2.0",
+      "sha256": "51e1b1b0195b4e563724be61222f05b964ac0ec074fa2e4d7fcc6bb40dd18899"
+    },
+    {
+      "path": "aosp/adapter-contract/settings.gradle.kts",
+      "license": "Apache-2.0",
+      "sha256": "2a3667eddc08e5ca57d9a977272f842e7b5a57d3c8c1c3065c5a988f3d9dfe01"
+    },
+    {
+      "path": "aosp/adapter-contract/settings.gradle.kts.license",
+      "license": "Apache-2.0",
+      "sha256": "2ff69c6784fc95a65f3ebc7b737326583e8eec2f2294885b49a4550fd33c72d6"
+    },
+    {
+      "path": "aosp/adapter-contract/src/test/java/com/android/server/push/ProductEnrollmentTest.java",
+      "license": "Apache-2.0",
+      "sha256": "84fa84e6d52949f7cd4672a77b5100faa0756d1281d2efdb346aa05c76147dc6"
+    },
+    {
+      "path": "aosp/adapter-contract/src/test/java/com/android/server/push/ProductIdentityTest.java",
+      "license": "Apache-2.0",
+      "sha256": "531c9af67a7844953ac5d0c1561d033ff6da3544a284084c67b2aa5eeb51ae9f"
+    },
+    {
+      "path": "aosp/adapter-contract/src/test/java/com/android/server/push/SQLiteSystemInboxTest.java",
+      "license": "Apache-2.0",
+      "sha256": "87c74d836e904286887eb72ef4cb00a59f5b453dc9afeab2e6cafd1a2c0be4d2"
+    },
+    {
+      "path": "aosp/adapter-contract/stubs/android/annotation/NonNull.java",
+      "license": "Apache-2.0",
+      "sha256": "d897c3f4d1fc97144f42626996a01fc9d3806387c4ec1db09ca276ffa0806aa9"
+    },
+    {
+      "path": "aosp/adapter-contract/stubs/android/app/push/IPushListener.java",
+      "license": "Apache-2.0",
+      "sha256": "1705b13dd3cbd623657ab311fadbbbb21a19f0d5f45e86d99bf47b2ba3f8fa81"
+    },
+    {
+      "path": "aosp/adapter-contract/stubs/android/app/push/IPushManager.java",
+      "license": "Apache-2.0",
+      "sha256": "43742b6a997193d0310d3273b139033c9eabf901badca1cbc73a468bc988f21a"
+    },
+    {
+      "path": "aosp/adapter-contract/stubs/android/os/SystemProperties.java",
+      "license": "Apache-2.0",
+      "sha256": "d2792847aba3c62d21c1ab68027d9ce60470dfcfff8adb4bd3658dca609254ca"
+    },
+    {
+      "path": "aosp/adapter-contract/stubs/com/android/server/SystemService.java",
+      "license": "Apache-2.0",
+      "sha256": "163302e906005f0bbfd67ddba0872c0ec20f56d5212f0033c748ea70f592bcdc"
+    },
+    {
+      "path": "aosp/baselines.json",
+      "license": "source/provenance metadata; upstream manifest terms retained",
+      "sha256": "78f88f6a0a3af031df2297fb69c35d1f56aab344ffe4936be01a74f574cb94e8"
+    },
+    {
+      "path": "aosp/frameworks/base/core/java/android/app/push/Android.bp",
+      "license": "Apache-2.0",
+      "sha256": "5c2de8e868197b37a71f55c0be1d527176352e59980c73f4ad50ea9d1143e1ca"
+    },
+    {
+      "path": "aosp/frameworks/base/core/java/android/app/push/IPushListener.aidl",
+      "license": "Apache-2.0",
+      "sha256": "eb9fb80d8562e21493edbca282d39f2439f80a718d79650d5353fb4e2187e025"
+    },
+    {
+      "path": "aosp/frameworks/base/core/java/android/app/push/IPushManager.aidl",
+      "license": "Apache-2.0",
+      "sha256": "13e16124d59d8a7e7fa7325b4e55a3cc0bbfc331d0262b0fd67d1625b68fdf16"
+    },
+    {
+      "path": "aosp/frameworks/base/core/java/android/app/push/IPushProvisioningManager.aidl",
+      "license": "Apache-2.0",
+      "sha256": "07172dc9dc69806d455ef98bc148fa5dfac4b84095431bd0e6e2c83f7297bba9"
+    },
+    {
+      "path": "aosp/frameworks/base/core/java/android/app/push/SystemPushManager.java",
+      "license": "Apache-2.0",
+      "sha256": "bd6485ce96b0b357dc1c1ab1772a186ad477c05fab032a750ce8f95d27a22f07"
+    },
+    {
+      "path": "aosp/frameworks/base/core/java/android/app/push/flags.aconfig",
+      "license": "Apache-2.0",
+      "sha256": "417003d3775225aed8d7816f09cb39586bdf2cba653a642c7770ebaa6c5d4633"
+    },
+    {
+      "path": "aosp/frameworks/base/services/core/java/com/android/server/push/AndroidCallerIdentityResolver.java",
+      "license": "Apache-2.0",
+      "sha256": "ef257277c6580e81424efe51b529c1d75e17c6f21854a57bc05ac8ed1b1c6851"
+    },
+    {
+      "path": "aosp/frameworks/base/services/core/java/com/android/server/push/AndroidKeyStorePushDeviceIdentity.java",
+      "license": "Apache-2.0",
+      "sha256": "8ba40427f8cbe0eda0748d3371f878db09f906cfac318adecb8565196982a758"
+    },
+    {
+      "path": "aosp/frameworks/base/services/core/java/com/android/server/push/ApplicationBindingStore.java",
+      "license": "Apache-2.0",
+      "sha256": "5a5a919485c70dc9d2ec24e0d1f1b00f4b4952d2eff9f05dda3a15263e6fc8c3"
+    },
+    {
+      "path": "aosp/frameworks/base/services/core/java/com/android/server/push/CallerIdentity.java",
+      "license": "Apache-2.0",
+      "sha256": "dadb5d93b8e181e34bc5e10f1fc3cb338b00995e6f29df12b50e67b6a7912e43"
+    },
+    {
+      "path": "aosp/frameworks/base/services/core/java/com/android/server/push/CallerIdentityResolver.java",
+      "license": "Apache-2.0",
+      "sha256": "d41c91995ff4e12e683b3eb957df6873c881b355bb76e07289e619c7fca2f5c2"
+    },
+    {
+      "path": "aosp/frameworks/base/services/core/java/com/android/server/push/DeviceProtectedPushProvisioningStore.java",
+      "license": "Apache-2.0",
+      "sha256": "4a272a4c987eb8fd0e3ec9438d4727febff5f35d2a5da0583b03a3212501a11c"
+    },
+    {
+      "path": "aosp/frameworks/base/services/core/java/com/android/server/push/DisabledTransport.java",
+      "license": "Apache-2.0",
+      "sha256": "fe03a727db0baa67c92ee55e4e9afc16f30a5067a7bd71942010b196c79a0781"
+    },
+    {
+      "path": "aosp/frameworks/base/services/core/java/com/android/server/push/InboxCoordinator.java",
+      "license": "Apache-2.0",
+      "sha256": "1a8e0b10fcb5ca6d08164a775fb6bbe950db01c87e9f166106ff57f4f3e05a9d"
+    },
+    {
+      "path": "aosp/frameworks/base/services/core/java/com/android/server/push/InboxMessage.java",
+      "license": "Apache-2.0",
+      "sha256": "4372ccd3ecbe669a709a5046b40be20de88068591a96e3f56f92969272a44e3f"
+    },
+    {
+      "path": "aosp/frameworks/base/services/core/java/com/android/server/push/ProductEnrollmentController.java",
+      "license": "Apache-2.0",
+      "sha256": "aa8b19dbaba7ab185ac337f9bb219111f28dc8fc184c2ef45c1dcc0fb254168b"
+    },
+    {
+      "path": "aosp/frameworks/base/services/core/java/com/android/server/push/PushApplicationDispatcher.java",
+      "license": "Apache-2.0",
+      "sha256": "d604d50e64f74add7397c8edddcd94b15e21d4095b4d65aab09a730c29747284"
+    },
+    {
+      "path": "aosp/frameworks/base/services/core/java/com/android/server/push/PushDeviceIdentity.java",
+      "license": "Apache-2.0",
+      "sha256": "8893f758cc324fa36aab5600d18c8b0374bed26067b93e9a2cb03d62d9d6adb6"
+    },
+    {
+      "path": "aosp/frameworks/base/services/core/java/com/android/server/push/PushDeviceIdentityController.java",
+      "license": "Apache-2.0",
+      "sha256": "1ca5f4db80f29d8c519eab6c57fab2e9f9abe83f527718ccbd97a271420dd6a9"
+    },
+    {
+      "path": "aosp/frameworks/base/services/core/java/com/android/server/push/PushManagerCore.java",
+      "license": "Apache-2.0",
+      "sha256": "06a3882825c3de949c973de0f7076c5c8b361d95185e3a1ac3ea3aac60550273"
+    },
+    {
+      "path": "aosp/frameworks/base/services/core/java/com/android/server/push/PushManagerService.java",
+      "license": "Apache-2.0",
+      "sha256": "4fc121e30a74a3e6441b93b28551e19135b1039eaed80d1d5489ae163cde7e0d"
+    },
+    {
+      "path": "aosp/frameworks/base/services/core/java/com/android/server/push/PushMessageMapper.java",
+      "license": "Apache-2.0",
+      "sha256": "043c4a0a21c39592d15d20cbd08c36a214daa526bf4205dc62ec1dcd3c6cc038"
+    },
+    {
+      "path": "aosp/frameworks/base/services/core/java/com/android/server/push/PushProtocolV2.java",
+      "license": "Apache-2.0",
+      "sha256": "035a9e0df471b02484095a5be1dfb843579edf61a99ca1580559db2a18f61777"
+    },
+    {
+      "path": "aosp/frameworks/base/services/core/java/com/android/server/push/PushProvisioningState.java",
+      "license": "Apache-2.0",
+      "sha256": "74e5ac96054a12432c52267ee54902a77e8c19593195ee47767e7376149e56d6"
+    },
+    {
+      "path": "aosp/frameworks/base/services/core/java/com/android/server/push/PushProvisioningStore.java",
+      "license": "Apache-2.0",
+      "sha256": "491cc4af491b0baede20ce52f4dab2a3e14faac505db259a1bbf2d60aadbdca1"
+    },
+    {
+      "path": "aosp/frameworks/base/services/core/java/com/android/server/push/PushTransportActivation.java",
+      "license": "Apache-2.0",
+      "sha256": "2051b051c812c6217158e045c3980cdc17c44a45764c9bf0dfd21abdcdc6bbfc"
+    },
+    {
+      "path": "aosp/frameworks/base/services/core/java/com/android/server/push/PushTransportCore.java",
+      "license": "Apache-2.0",
+      "sha256": "342593e8a7539ae07086455af5f8a44b5f71f74dac0c1e35f40bb3edff3c391c"
+    },
+    {
+      "path": "aosp/frameworks/base/services/core/java/com/android/server/push/PushTransportLifecycle.java",
+      "license": "Apache-2.0",
+      "sha256": "63b9ef2a4a8ac34ceb61ac54073eb3dd32f04fcb131f853cb738088eee40c1aa"
+    },
+    {
+      "path": "aosp/frameworks/base/services/core/java/com/android/server/push/SQLiteSystemInbox.java",
+      "license": "Apache-2.0",
+      "sha256": "e93211b7a627a9bac427c5f628bb3b97a283cf6e08761b3a31648b0a892c563a"
+    },
+    {
+      "path": "aosp/frameworks/base/services/core/java/com/android/server/push/SystemInbox.java",
+      "license": "Apache-2.0",
+      "sha256": "2ad8a060c4e4f75e69d34cd51272ad88226046ec5c08af9aed0f3d409f240b3a"
+    },
+    {
+      "path": "aosp/frameworks/base/services/core/java/com/android/server/push/SystemPushDeliveryHandler.java",
+      "license": "Apache-2.0",
+      "sha256": "6f28b1f06bb159427ec1fc207700e04184875dc1ed09c1e1402569df69020edd"
+    },
+    {
+      "path": "aosp/frameworks/base/services/core/java/com/android/server/push/SystemPushSocketConnector.java",
+      "license": "Apache-2.0",
+      "sha256": "1629bc47100b34c6ce4b3a984b015b8a9dc7fcf7041b90cb51f6757b0a440f81"
+    },
+    {
+      "path": "aosp/frameworks/base/services/core/java/com/android/server/push/SystemPushTransport.java",
+      "license": "Apache-2.0",
+      "sha256": "44f7f491e54e2563b06cf244968374784f2c7aa99ceedc8c657ceb23bf95f8a7"
+    },
+    {
+      "path": "aosp/frameworks/base/services/core/java/com/android/server/push/SystemPushTransportFactory.java",
+      "license": "Apache-2.0",
+      "sha256": "17101cc46679cfcc523678e099563f1cce4cf53364c28babb519b80dabf42d7b"
+    },
+    {
+      "path": "aosp/frameworks/base/services/core/java/com/android/server/push/SystemPushWebSocket.java",
+      "license": "Apache-2.0",
+      "sha256": "3c84c010df648c93c68a14c1fa217eca9e988f65e8b75cc206f4758fbef0a2be"
+    },
+    {
+      "path": "aosp/frameworks/base/services/core/java/com/android/server/push/SystemPushWebSocketFrameCodec.java",
+      "license": "Apache-2.0",
+      "sha256": "b9ef7791190760924ffb79ed64733c7a8cafc4383cea839114fe70babae5a3c4"
+    },
+    {
+      "path": "aosp/frameworks/base/services/core/java/com/android/server/push/SystemPushWebSocketSession.java",
+      "license": "Apache-2.0",
+      "sha256": "a1fde33cf79961d4e29263dc1476a33af7a3979e0054bf86b4e6762a3e71da4c"
+    },
+    {
+      "path": "aosp/patches/frameworks-base.patch",
+      "license": "Apache-2.0 for own changes; upstream context original terms",
+      "sha256": "38315e447a87ed7b4d672b9e45c7494639f8b7c6f28c0ca7ec48576ae95ee1d6"
+    },
+    {
+      "path": "aosp/patches/packages-apps-FaceUnlock.patch",
+      "license": "Apache-2.0 for own changes; upstream context original terms",
+      "sha256": "59847e9651d33cafc1703dda4bd04902f87a9d6229c834cd5d94104a8ca878b8"
+    },
+    {
+      "path": "aosp/patches/packages-inputmethods-LatinIME.patch",
+      "license": "Apache-2.0 for own changes; upstream context original terms",
+      "sha256": "c8f4480f0613ceaf8e59eb2e9dfb2bac5afec929e5719e0f479f079126b9ac17"
+    },
+    {
+      "path": "aosp/patches/system-sepolicy.patch",
+      "license": "Apache-2.0 for own changes; upstream context original terms",
+      "sha256": "d9031b486aa597c1275c89d56e31f6427bd5db6b589848b6194a5dacc39f5045"
+    },
+    {
+      "path": "aosp/test-core.sh",
+      "license": "Apache-2.0",
+      "sha256": "4f8b55ddba41402d776421638a10773cee6f12bbb915fc4ef3e4a837d03507a6"
+    },
+    {
+      "path": "aosp/tests/com/android/server/push/InboxCoordinatorTest.java",
+      "license": "Apache-2.0",
+      "sha256": "673b7669fbe17035ff48591ce45e9cd8ceaeb8ab8bfa5ad329bfe3891afc8b67"
+    },
+    {
+      "path": "aosp/tests/com/android/server/push/PushApplicationDispatcherTest.java",
+      "license": "Apache-2.0",
+      "sha256": "408d3feb0d542cd051551f67a45671d666d787a5c0ee59675b008794dd0a3c4d"
+    },
+    {
+      "path": "aosp/tests/com/android/server/push/PushManagerCoreTest.java",
+      "license": "Apache-2.0",
+      "sha256": "9a405be915649e51df6847f4c80f26b17e38eea224677ff6d7db5e1713fbbe28"
+    },
+    {
+      "path": "aosp/tests/com/android/server/push/PushManagerServiceTest.java",
+      "license": "Apache-2.0",
+      "sha256": "4bda55a98b6ca8a1feef84e072e3ffc3dec722d0ea3037a8ecb6d71ea91c56c6"
+    },
+    {
+      "path": "aosp/tests/com/android/server/push/PushTransportCoreTest.java",
+      "license": "Apache-2.0",
+      "sha256": "970f02ed1fd01b70ee61ceb586f96d1a1e86a549ee3e40c65f2773fc45bd69e0"
+    },
+    {
+      "path": "aosp/tests/com/android/server/push/SystemPushTransportTest.java",
+      "license": "Apache-2.0",
+      "sha256": "b64b41ca3866818cba5f3188345e28c78d90a7fe47e84bb3313af477a3d123f1"
+    },
+    {
+      "path": "aosp/tests/stubs/android/annotation/NonNull.java",
+      "license": "Apache-2.0",
+      "sha256": "d897c3f4d1fc97144f42626996a01fc9d3806387c4ec1db09ca276ffa0806aa9"
+    },
+    {
+      "path": "aosp/tests/stubs/android/app/push/IPushListener.java",
+      "license": "Apache-2.0",
+      "sha256": "1705b13dd3cbd623657ab311fadbbbb21a19f0d5f45e86d99bf47b2ba3f8fa81"
+    },
+    {
+      "path": "aosp/tests/stubs/android/app/push/IPushManager.java",
+      "license": "Apache-2.0",
+      "sha256": "43742b6a997193d0310d3273b139033c9eabf901badca1cbc73a468bc988f21a"
+    },
+    {
+      "path": "aosp/tests/stubs/android/content/Context.java",
+      "license": "Apache-2.0",
+      "sha256": "81268fbf16d469bb60e1774a5a9956b7d8884996ce9190f9964836276fd44751"
+    },
+    {
+      "path": "aosp/tests/stubs/android/content/pm/PackageInfo.java",
+      "license": "Apache-2.0",
+      "sha256": "6826441624a2b509531b656658d1ef5b29a80f5756e2709d507f8dff388548fe"
+    },
+    {
+      "path": "aosp/tests/stubs/android/content/pm/PackageManager.java",
+      "license": "Apache-2.0",
+      "sha256": "2ba1c352bbec433067d77aa7ed483974b9057d3e3f17f2d3e2c3c4b23e9848df"
+    },
+    {
+      "path": "aosp/tests/stubs/android/content/pm/Signature.java",
+      "license": "Apache-2.0",
+      "sha256": "226d981a4dbe8779f1844b889b0982226a5fcea553a020ae82d4db2f22fe2b26"
+    },
+    {
+      "path": "aosp/tests/stubs/android/content/pm/SigningInfo.java",
+      "license": "Apache-2.0",
+      "sha256": "100ad2bb70006cfad2903946d790b1a739f1fd9c5c24b0cae85f76543650ef65"
+    },
+    {
+      "path": "aosp/tests/stubs/android/os/Binder.java",
+      "license": "Apache-2.0",
+      "sha256": "a0b888989ea27168f12a38571695123ec33cab0c7e63fac228e87695d57238b1"
+    },
+    {
+      "path": "aosp/tests/stubs/android/os/RemoteException.java",
+      "license": "Apache-2.0",
+      "sha256": "357e2aa17a91a0e4f1887fbb241fefe1abd4486fcf396b939daafb6d6292bfa2"
+    },
+    {
+      "path": "aosp/tests/stubs/com/android/server/SystemService.java",
+      "license": "Apache-2.0",
+      "sha256": "fe52a17aa29d2f92169d6617b8c1e8eca41321386f307e5fe1156f79776e39bb"
+    },
+    {
+      "path": "aosp/tests/stubs/com/android/server/push/SQLiteSystemInbox.java",
+      "license": "Apache-2.0",
+      "sha256": "57fbddc54d3eb64aa64240cfac70e5fd1e668bde37d22f68789f6fc81d7d0b4f"
+    },
+    {
+      "path": "aosp/tests/stubs/com/android/server/push/SystemPushTransportFactory.java",
+      "license": "Apache-2.0",
+      "sha256": "e9d384afadab0d3b5df200b1f661875a9fc98f321cc77ea60bd1d7e7bf5970f6"
+    },
+    {
+      "path": "aosp/upstream-manifest.xml",
+      "license": "source/provenance metadata; upstream manifest terms retained",
+      "sha256": "0bd84a1b99ae92de851572d81e8b516a371c8ef221f70b82df63968a705c49a9"
+    },
+    {
+      "path": "cmd/api/ack_fault.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "6b212dd3f6506a7d2222813cf50fd05292c9afd63790f7cd634d89c388a975db"
+    },
+    {
+      "path": "cmd/api/ack_fault_test.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "9f7375d7cda873fcd386964757aa8c001a61247803fe2faf61c6fd20d58026a2"
+    },
+    {
+      "path": "cmd/api/main.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "7526ddd1be08133a0cb12f654dfc61d22a6d6530c6263e73313d0a0ebd749f7a"
+    },
+    {
+      "path": "cmd/device-admin/main.go",
+      "license": "Apache-2.0",
+      "sha256": "1392bb675c9f15b88da089d6eec128f3dafb09cea27530d8a79811c4c5a6a82a"
+    },
+    {
+      "path": "cmd/outbox/main.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "6507783852021ff63ff1aa1e8b4d675b429ee4581a492c9368a7b882a0c1ee6e"
+    },
+    {
+      "path": "cmd/pushctl/main.go",
+      "license": "Apache-2.0",
+      "sha256": "c6dbd3fbbe03fd54933cc411858164a87a2d8b69ce207e83eba3d1e1322e2f1b"
+    },
+    {
+      "path": "cmd/pushctl/main_test.go",
+      "license": "Apache-2.0",
+      "sha256": "744845457317889dacdcf1c4b8099f6300196191a710b7d3492254030482edf4"
+    },
+    {
+      "path": "cmd/reference-backend/main.go",
+      "license": "Apache-2.0",
+      "sha256": "942da87c03ff68d3703a4a7ba981d68c12d60e14e48d17603452236d158ae3ce"
+    },
+    {
+      "path": "cmd/reference-backend/main.go.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "compose.yaml",
+      "license": "Apache-2.0",
+      "sha256": "647522e479a0bae74e07d909466919af340bfd8bb0c5b6f23d930c254de9c26f"
+    },
+    {
+      "path": "compose.yaml.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "deployment/ansible/ansible.cfg",
+      "license": "Apache-2.0",
+      "sha256": "3ff4f2527d269749ac2eeadbd6f7b255013aa27694015f95e482cf0f8b5b7bf3"
+    },
+    {
+      "path": "deployment/ansible/ansible.cfg.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "deployment/ansible/common.yml",
+      "license": "Apache-2.0",
+      "sha256": "37ad6feda6f7ea97248abd034d6704a14e3eac1dd46242e60a94a1a08e138f9f"
+    },
+    {
+      "path": "deployment/ansible/common.yml.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "deployment/ansible/deploy.yml",
+      "license": "Apache-2.0",
+      "sha256": "266f35e6c94f058c35170d6c8cba2ff739158f854e6109b84528c59d909a12f5"
+    },
+    {
+      "path": "deployment/ansible/deploy.yml.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "deployment/ansible/finalize-existing.py",
+      "license": "Apache-2.0",
+      "sha256": "c7379b9818ffbe48cf72e3122e3c3a590e56bd8382c606f306387dc86382d1f5"
+    },
+    {
+      "path": "deployment/ansible/finalize-existing.py.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "deployment/ansible/finalize.yml",
+      "license": "Apache-2.0",
+      "sha256": "010b81a913fd4246177afa3834c430553b09d1d0ad7464691f7e29dc9f1b3793"
+    },
+    {
+      "path": "deployment/ansible/finalize.yml.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "deployment/ansible/inventory.yml",
+      "license": "Apache-2.0",
+      "sha256": "6b539aadeb19f78ca324acb0f60798d9f0d55005220a094c2b2c08b865ef3893"
+    },
+    {
+      "path": "deployment/ansible/inventory.yml.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "deployment/ansible/operator-checks.yml",
+      "license": "Apache-2.0",
+      "sha256": "145bc914e0e1025466bb04e35e11ecf9239d4a3d2933dece2b64ee31b276c178"
+    },
+    {
+      "path": "deployment/ansible/operator-checks.yml.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "deployment/ansible/preflight.yml",
+      "license": "Apache-2.0",
+      "sha256": "2fe3a3995731f194df0c8a90e750b0f3964a9db06b068c82d73475242253b997"
+    },
+    {
+      "path": "deployment/ansible/preflight.yml.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "deployment/ansible/prepare-release.py",
+      "license": "Apache-2.0",
+      "sha256": "dec1fc7bcdc4e533d38323811ece93b63fb4b91e1d0f6a459f9f08f006191399"
+    },
+    {
+      "path": "deployment/ansible/prepare-release.py.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "deployment/ansible/recovery_guard.py",
+      "license": "Apache-2.0",
+      "sha256": "28c3008d42defc685b3904575ac9aab20e61c36e51ed1fe04329dec1d3e3a692"
+    },
+    {
+      "path": "deployment/ansible/recovery_guard.py.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "deployment/ansible/release_check.py",
+      "license": "Apache-2.0",
+      "sha256": "fafdbe527f5f74154618473d20031fcb720f4ba759d8f8d8689c70002bda9bf5"
+    },
+    {
+      "path": "deployment/ansible/release_check.py.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "deployment/ansible/schema-check.sql",
+      "license": "Apache-2.0",
+      "sha256": "6ad31d23184a4aaf81ab5b6083cc04fb8a25e3f7c57daf0ecccffe4c4e9875c2"
+    },
+    {
+      "path": "deployment/ansible/schema-check.sql.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "deployment/ansible/test_recovery.py",
+      "license": "Apache-2.0",
+      "sha256": "fe0e0d73ff1756e03cbf3aa35a1ad786dc9c3ec387c2b1d913c2454f3094363a"
+    },
+    {
+      "path": "deployment/ansible/test_recovery.py.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "deployment/ansible/vars.example.yml",
+      "license": "Apache-2.0",
+      "sha256": "2de5859f56513cef1b3fb78dbb32588c98af856577b6e567997ef29a3c8587cc"
+    },
+    {
+      "path": "deployment/ansible/vars.example.yml.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "deployment/ansible/verify-tasks.yml",
+      "license": "Apache-2.0",
+      "sha256": "67806a5526dafba3af0aac8fe48b05968a3aeac465c46cc9a38396095dcb16b4"
+    },
+    {
+      "path": "deployment/ansible/verify-tasks.yml.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "deployment/ansible/verify.yml",
+      "license": "Apache-2.0",
+      "sha256": "ab2db1441967beaa0a8613ab841d3cdf6d869dd4458440e07e24c7eb6802bb90"
+    },
+    {
+      "path": "deployment/ansible/verify.yml.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "deployment/server/.env.example",
+      "license": "Apache-2.0",
+      "sha256": "2732fa391d9b00da7b1d86500a9857fd6e5e96e60af500604240af0544f20978"
+    },
+    {
+      "path": "deployment/server/.env.example.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "deployment/server/.gitignore",
+      "license": "Apache-2.0",
+      "sha256": "27ab0930f60ea4518fdaa7d3af1dc7dae11c0f72c31c09281c8cbf96cd4ec60c"
+    },
+    {
+      "path": "deployment/server/.gitignore.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "deployment/server/Caddyfile",
+      "license": "Apache-2.0",
+      "sha256": "45088a85f1b26ae2acc814471f43587ca027b0c12e420ce27be0b3413498f772"
+    },
+    {
+      "path": "deployment/server/Caddyfile.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "deployment/server/Caddyfile.product-lab",
+      "license": "Apache-2.0",
+      "sha256": "46a1158a112aa284a1a819ce5ca7399f778d6ce7bfed8c6a57536d1ef4480c73"
+    },
+    {
+      "path": "deployment/server/Caddyfile.product-lab.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "deployment/server/Dockerfile",
+      "license": "Apache-2.0",
+      "sha256": "34a474229fc7413b738391aadefe1c661f218596c4ad2bc346894b24641e891c"
+    },
+    {
+      "path": "deployment/server/Dockerfile.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "deployment/server/SYSTEMD-NOTE.md",
+      "license": "CC-BY-4.0 --",
+      "sha256": "97b1d9eef78e4bd99526f4331394e9190117f0c1f8a39ac829717476d325873b"
+    },
+    {
+      "path": "deployment/server/compose.product-lab.yaml",
+      "license": "Apache-2.0",
+      "sha256": "6b6ff4e95c2dbb295851782ef129cb6c3238837550eecbac2fee797cfcfabf55"
+    },
+    {
+      "path": "deployment/server/compose.product-lab.yaml.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "deployment/server/compose.recovery.yaml",
+      "license": "Apache-2.0",
+      "sha256": "a9f31ea67eacf9201031156cd06786e0a1723e1a3f469306c91bc9cbb9c809c1"
+    },
+    {
+      "path": "deployment/server/compose.recovery.yaml.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "deployment/server/compose.yaml",
+      "license": "Apache-2.0",
+      "sha256": "560de5af70f7c2a0499fb1cfec55f897d0eee10516e57483391d141a07e2d61a"
+    },
+    {
+      "path": "deployment/server/compose.yaml.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "deployment/server/nats-server.conf",
+      "license": "Apache-2.0",
+      "sha256": "2f021dec3ff3a44941c4c96dc39e9553b6d2f614a90c868c5b2224b80f2dc8d4"
+    },
+    {
+      "path": "deployment/server/nats-server.conf.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "deployment/server/scripts/backup-postgres.sh",
+      "license": "Apache-2.0",
+      "sha256": "ff23a947cc3e43b45af6e22a2fe5f22f5a4d550639ed0f4da7acee7f644a3117"
+    },
+    {
+      "path": "deployment/server/scripts/backup-postgres.sh.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "deployment/server/scripts/down.sh",
+      "license": "Apache-2.0",
+      "sha256": "a7d3cad6797aa0ea26944fe62454c6eef629d2e5309cc08ba50f52acb09cbe67"
+    },
+    {
+      "path": "deployment/server/scripts/down.sh.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "deployment/server/scripts/fresh-reset.sh",
+      "license": "Apache-2.0",
+      "sha256": "7ffb28116c94f106930ac0e013e4679c8e34365c2541ffbbeb530e8d4484ce6b"
+    },
+    {
+      "path": "deployment/server/scripts/fresh-reset.sh.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "deployment/server/scripts/gateway-failover-lab.sh",
+      "license": "Apache-2.0",
+      "sha256": "90f7481d0d5b58382f1ad62afa05f86f203fef26ae77a25a8126cd2409e8d9cf"
+    },
+    {
+      "path": "deployment/server/scripts/gateway-failover-lab.sh.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "deployment/server/scripts/list-migrations.sh",
+      "license": "Apache-2.0",
+      "sha256": "b94377a7940482d6c40fe925303ab603764439aa61a4330f43e6a692051bd35f"
+    },
+    {
+      "path": "deployment/server/scripts/list-migrations.sh.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "deployment/server/scripts/logs.sh",
+      "license": "Apache-2.0",
+      "sha256": "bb2421c08bbbb49deec9538cd2d15ea953edb8044cc3b30677aa8d570800c36c"
+    },
+    {
+      "path": "deployment/server/scripts/logs.sh.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "deployment/server/scripts/preflight.sh",
+      "license": "Apache-2.0",
+      "sha256": "40e78583c8876b3a2a7cf17d23c57add95b76ee77480a98d9d64256265852c33"
+    },
+    {
+      "path": "deployment/server/scripts/preflight.sh.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "deployment/server/scripts/status.sh",
+      "license": "Apache-2.0",
+      "sha256": "809d79bab5ef62d69dbb01b3929860ce2903c28eda9f644f5b006c4b1c68ecbc"
+    },
+    {
+      "path": "deployment/server/scripts/status.sh.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "deployment/server/scripts/up.sh",
+      "license": "Apache-2.0",
+      "sha256": "8610352f3c1fbe16a03b4e75b4cd1413811bb86d7b345f4886609302da9c0bd7"
+    },
+    {
+      "path": "deployment/server/scripts/up.sh.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "deployment/smoke/get-message.sh",
+      "license": "Apache-2.0",
+      "sha256": "3e6437760de6367e7d2e766db4f56cc68450d12a2097182a615a945c733a444f"
+    },
+    {
+      "path": "deployment/smoke/get-message.sh.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "deployment/smoke/send-message.sh",
+      "license": "Apache-2.0",
+      "sha256": "9880e15ef3b6f333e5bf05a9a14728f35904fe08023bf1ee965c6c69c032c714"
+    },
+    {
+      "path": "deployment/smoke/send-message.sh.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "deployment/smoke/server-health.sh",
+      "license": "Apache-2.0",
+      "sha256": "917893505ac1ed76a2bde9491c958a6e55d37ff8d81ec50557216aed332b5d38"
+    },
+    {
+      "path": "deployment/smoke/server-health.sh.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "docs/adr/001-native-android-transport.md",
+      "license": "CC-BY-4.0 --",
+      "sha256": "13efed5b9bb0948965bfc8193383fbf04dfa07b07242d99757b3849fad1e405d"
+    },
+    {
+      "path": "docs/adr/002-android-keystore-key-algorithm.md",
+      "license": "CC-BY-4.0 --",
+      "sha256": "6430c2e878c4e97bdabc918b000dfaf823f3d46ed6192f3a723e4173784eb71e"
+    },
+    {
+      "path": "docs/adr/003-delivery-sequence-scopes.md",
+      "license": "CC-BY-4.0 --",
+      "sha256": "9d1e2ef6370c5bce34ecfb282670a35f84779e11210dfcb731286a22dd60e3c2"
+    },
+    {
+      "path": "docs/adr/004-android-transport-security-boundary.md",
+      "license": "CC-BY-4.0 --",
+      "sha256": "94b3b0b149597d5410dbb5c9fb093b55605b29a5131c349edecefec1bc4d7518"
+    },
+    {
+      "path": "docs/api.md",
+      "license": "CC-BY-4.0 --",
+      "sha256": "1df2de7b7b50694e747ef19204a33f1ac34b2caa3d43a1ee3f0a9238a41891ea"
+    },
+    {
+      "path": "docs/architecture.md",
+      "license": "CC-BY-4.0 --",
+      "sha256": "0f292332946bc0df72954f91fb1485c1504813099390eb079aa502bbe36928b8"
+    },
+    {
+      "path": "docs/configuration.md",
+      "license": "CC-BY-4.0 --",
+      "sha256": "a8658cd90f2ed68e67881a06e94a1ebdf80eb665316aa284289d43f265f1b8f6"
+    },
+    {
+      "path": "docs/device-protocol.md",
+      "license": "CC-BY-4.0 --",
+      "sha256": "5ca2d2842bc26562a4811c8c36e49db1e18598d1622e16565626bea426e5ca08"
+    },
+    {
+      "path": "docs/governance/open-architecture-decisions.md",
+      "license": "CC-BY-4.0 --",
+      "sha256": "a5b4359d8e9b3e4b3fe3838a4d4ad72351d8fc504d06ee08212c1982b6914d58"
+    },
+    {
+      "path": "docs/integration/android-sdk.md",
+      "license": "CC-BY-4.0 --",
+      "sha256": "862a8eb81a36be482c1f877f3cf3951cba873d3831e3bc25d920be1fe542c247"
+    },
+    {
+      "path": "docs/integration/event-interface.md",
+      "license": "CC-BY-4.0 --",
+      "sha256": "eb76c38de39f32b1e3e44e6616fa4cdb9ba31956fd285d9881019a72a74ac6d9"
+    },
+    {
+      "path": "docs/integration/northbound-api.md",
+      "license": "CC-BY-4.0 --",
+      "sha256": "01efbf68a20fd4d73697c9481605cfdb8035fa312fd7b885a6da72c2f564f83c"
+    },
+    {
+      "path": "docs/integration/public-contracts.md",
+      "license": "CC-BY-4.0 --",
+      "sha256": "4829a558a6aefe23181676fb2fbd39eddf302558593cba08f445554f5998802f"
+    },
+    {
+      "path": "docs/m2-5-delivery-reliability.md",
+      "license": "CC-BY-4.0 --",
+      "sha256": "acc5a2b329e6ca0cd436a8381911400bce9a0c990bc592fcf292337ae9f036b9"
+    },
+    {
+      "path": "docs/northbound-v4.md",
+      "license": "CC-BY-4.0 --",
+      "sha256": "a37901ad8b7058a37ada401eccc44c363a750ac5ec741a2b7170853fcc021f9e"
+    },
+    {
+      "path": "docs/openapi/LICENSE",
+      "license": "CC-BY-4.0",
+      "sha256": "acb6c6ec464d6c1788431de92e7e50f09daa75900aefb3a775edfc51f0d26fd0"
+    },
+    {
+      "path": "docs/openapi/northbound-v4.json",
+      "license": "CC-BY-4.0",
+      "sha256": "2c8bffa6e83e7d933bec3b98004b18ee281e060c8c18ea6a91ddd2ff9b4fbf7a"
+    },
+    {
+      "path": "docs/openapi/northbound-v4.json.license",
+      "license": "CC-BY-4.0",
+      "sha256": "e05d77c17bc4fdd0331eda8aeee74225e706a43fcf3226c207df2b136a157113"
+    },
+    {
+      "path": "docs/platform/invariants.md",
+      "license": "CC-BY-4.0 --",
+      "sha256": "01e5ef43aba35d2e7685471e08d0330cf47db7e4ba6f2ff32aada15a90ec8f39"
+    },
+    {
+      "path": "go.mod",
+      "license": "Apache-2.0",
+      "sha256": "0bf1bddbe1370e8925e21fd245ff1b2260b78fffba85c9cd253550ae602a1aec"
+    },
+    {
+      "path": "go.mod.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "go.sum",
+      "license": "Apache-2.0",
+      "sha256": "672951f838ea8bab310c17bef9443ff9d73f16ee7dd7009e80e367955ad52e03"
+    },
+    {
+      "path": "go.sum.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "internal/admincli/device.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "0a76c6a6d19180c4c1a05ad5f3ff699c6142cc75fd02adcde43106ae5468d55b"
+    },
+    {
+      "path": "internal/admincli/device_test.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "1c40fe88778e2e9c9253950ec21a6d3db4c96cabb1f76dc5ebcf4fa8456064d8"
+    },
+    {
+      "path": "internal/core/device_service.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "29a51413eb809920b5beadc9191bc6e929a38e1ae6ab2f0a36c00503ddfbff3a"
+    },
+    {
+      "path": "internal/core/device_service_test.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "0415a7a51558ba41b3934aa33c7fe665e42e20e38c051921767457e746227082"
+    },
+    {
+      "path": "internal/core/model.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "2af3b9f6adaa85c3230d7a38f7da1f0d8ee0a524d3421f54e17cd142fa1b5006"
+    },
+    {
+      "path": "internal/core/service.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "736abb7f4b83fdf183d08e7f3e22f752bed7ee8f501df08e7adff11fc1a3be78"
+    },
+    {
+      "path": "internal/core/service_test.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "21b165eec157d4b8616b58bb6a5e576b35904e0d006eca5d13579e67ac6a9142"
+    },
+    {
+      "path": "internal/delivery/delivery.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "98a95f2f199030aad4736ddff7334efb4caf7ad9af8e089726fe29436b09e05f"
+    },
+    {
+      "path": "internal/delivery/delivery_test.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "174db31f5868f69491fca8a6e7afef242ad4bfcc00c5918a0813a80d96de2ba9"
+    },
+    {
+      "path": "internal/delivery/distributed_dispatcher.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "1d547dbd1278b5e7a4f131e0e6d068076672ec067a7120396d3d1c0e5f8333fb"
+    },
+    {
+      "path": "internal/delivery/distributed_dispatcher_test.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "996f6ff25a92b930b876a1daf1aad8ce230d527ad326fb2756657da018d6b973"
+    },
+    {
+      "path": "internal/delivery/dual_dispatcher.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "532616200e58d4521a7c3a7eb6333a4ff2a935855336156924096242f8636a26"
+    },
+    {
+      "path": "internal/delivery/dual_dispatcher_test.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "033002cb8882e0c0f51072dc09be91896ed3d7698f7be7c1aef737b237f86656"
+    },
+    {
+      "path": "internal/deviceauth/authenticator.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "0385cc8951f4364ed03ccb2fcea090ac815526e8ca5e1f2a26003d6b86e44b2d"
+    },
+    {
+      "path": "internal/deviceauth/authenticator_test.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "92ded1de9ccb6ef4c99423973e4a1e064e45a2cee7f0376b69662031ecb3a5fe"
+    },
+    {
+      "path": "internal/deviceauth/conformance_test.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "e7de3e15bf367e6f233e3a8b91e6bd4608da51a6e54fd34be430a940b3cfd5c9"
+    },
+    {
+      "path": "internal/deviceauth/device_authenticator.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "def497746bcda284e97e01af92c8e398c1a5ea8ea1fefa588a0b20103bde314a"
+    },
+    {
+      "path": "internal/deviceauth/device_authenticator_test.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "a6fe57d4ee4cec619823b7317a5f951bef2d1646e4c991cbfaa2597db483a22a"
+    },
+    {
+      "path": "internal/deviceauth/testdata/protocol-v2-auth.json",
+      "license": "AGPL-3.0-only",
+      "sha256": "4415208a3cca64181d67b4b9a5e7509bf589ed454b1bc51c157938900a2a9691"
+    },
+    {
+      "path": "internal/deviceauth/testdata/protocol-v2-auth.json.license",
+      "license": "AGPL-3.0-only",
+      "sha256": "6431ed215b7c7136f541f941f0f9663e66387f9494c996ecb14e68b931525fbc"
+    },
+    {
+      "path": "internal/devicegateway/handler.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "05098caad9fe01ba2a613273097a5d656580b602132605a007142b17d5e3adfd"
+    },
+    {
+      "path": "internal/devicegateway/handler_test.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "8391e20b3b13cfa5b6543c34db79d1a550e6af1bd9e18080d5787e910a70a5da"
+    },
+    {
+      "path": "internal/devicegateway/handler_v1_writer_test.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "5d028996c2dc6c9874244f5d05842709c4e80254795c8b7aa901bf88929c7670"
+    },
+    {
+      "path": "internal/devicegateway/handler_v2.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "1153ada28baace8798a988b8283be6011675a6562ff8c3f725e25ead8e132a7f"
+    },
+    {
+      "path": "internal/devicegateway/handler_v2_test.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "7d4de7d093231c92139f5dc552cbb74485a678025c2d64579f0b0a2c73b31bb7"
+    },
+    {
+      "path": "internal/devicegateway/handler_v2_writer_test.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "277cb03e9294f13250a4a250d6122af8a0519d5ef2f4b97480d9bdaf33c2ef81"
+    },
+    {
+      "path": "internal/devicegateway/metrics_v2.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "ea6f3a3b6042dc7a190cd44184cac479fe32f49d50392af5cb0f32c5f699ebfc"
+    },
+    {
+      "path": "internal/devicegateway/metrics_v2_test.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "001544dc3bd55b5d1cc7748156d1a1288280af49754d854363589e0e59c95b44"
+    },
+    {
+      "path": "internal/devicegateway/registry.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "4f0c5cb4976f0b4bccb830839adbdfbb0f8dd6ae5b5345a73cf5d8ec96b54592"
+    },
+    {
+      "path": "internal/devicegateway/registry_test.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "b28a3ca5c7dbf46020b4bd0ca407cb4589d08d0bef4637b272f50cfaa25d8a5d"
+    },
+    {
+      "path": "internal/devicekey/key.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "df9d806276bb0468cefa4f077a3ecaaeb4d62a305ee5e1568e77fee5f7359ec6"
+    },
+    {
+      "path": "internal/httpapi/api.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "683e6ec3560181060274afdca0bb73b39f703ad5415411819e05928cd8dbc7ef"
+    },
+    {
+      "path": "internal/httpapi/api_test.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "5e6aadbbe6a0321a88e8376e926436e2cced0c9af4090d71fff7544f0eece135"
+    },
+    {
+      "path": "internal/memory/repository.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "8f1f3ef780ea37c2460ce2a2148b43571e397060d0c7a60fa22645a1ee9108f9"
+    },
+    {
+      "path": "internal/natstransport/consumer.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "b924ebf0d099399d68a8424d15d067f63894f19d17b1a68cf1dcedc45b8e05dd"
+    },
+    {
+      "path": "internal/natstransport/gateway_router.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "1dd62d4df1795988a267e0dc6da26c874566e706d3bf942153bec1b25962c4ba"
+    },
+    {
+      "path": "internal/natstransport/multigateway_integration_test.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "09d38382a40db79f9afa796455950cef0994092c7955670326570ed1be169871"
+    },
+    {
+      "path": "internal/natstransport/transport.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "438679332ba36c126d1b37c9446416eeb303c699cadead59dea81c8dbea517a7"
+    },
+    {
+      "path": "internal/natstransport/transport_integration_test.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "aed383ed2f7dfb0f215ec6373880a5ac400fa73ef6b720029ce8aa7837d5e9b7"
+    },
+    {
+      "path": "internal/natstransport/transport_test.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "302c28a05f0db700df6b23f431e3613ca1e01134779bef80b2c4adc9226a41b2"
+    },
+    {
+      "path": "internal/northbound/contract_test.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "480b7ed93c6957cf6ef17c15cf7b123724338a234e5c14dbc6b390aa6e7f9c93"
+    },
+    {
+      "path": "internal/northbound/enrollment.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "5fc73490e407ce41ea41497cd0fbbe17f47bed6bcd51c3e9217caba6142d3ec3"
+    },
+    {
+      "path": "internal/northbound/http.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "d5c2e0e67ce1e050437e9a08ac65f3d2288c8ad3f307c5de543be4224514e307"
+    },
+    {
+      "path": "internal/northbound/integrated_test.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "1afeec001976c874cd39652871081d2b4617cf232be27def7647755c0aea042e"
+    },
+    {
+      "path": "internal/northbound/integration_test.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "1d1b4ce7ebcc107ef68ef7a93330a74f41fe36b1fc96ad19ed03c7b0aca8c94d"
+    },
+    {
+      "path": "internal/northbound/joint_test.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "2695243106fd1248dd08558d2092391a7b3e89a58664ced752c568edd89b4348"
+    },
+    {
+      "path": "internal/northbound/limits_test.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "c063951a17739e9552e80915e5a49c3714fdb3adb2197e030da8cfb86c983c40"
+    },
+    {
+      "path": "internal/northbound/management.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "ec7cb941e5e66fc6bea9fd43a8c9a99c44f92544168b32084e51b1831a9e12b0"
+    },
+    {
+      "path": "internal/northbound/messages.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "d43ae0891abf10867831a783a2e4c43bbce9c8d9ae14e4d1243d13ac3e3e1eb0"
+    },
+    {
+      "path": "internal/northbound/migration_test.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "89622c992a5a4fcde8f1a33f15755674f270d957b926f59d97cb6611e593a754"
+    },
+    {
+      "path": "internal/northbound/model.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "9746b1abdbfc943c5833afc584c96061ff7728ceec1098df61cfb7edc87907c0"
+    },
+    {
+      "path": "internal/northbound/observability_test.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "cce33268adf7d430f72ec2b2311ec67e4f0f7d621112f76b67f6a50b2a6cf44b"
+    },
+    {
+      "path": "internal/northbound/openapi.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "50a2256eb8b5bbc0f030544ecb83df4e35209cb29120a7d6473120571a2e98fc"
+    },
+    {
+      "path": "internal/northbound/read.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "cb9819d7fc19f9b1d66863cf12f8d95ad21b8df8c4c62e631f04bee43c2787f1"
+    },
+    {
+      "path": "internal/northbound/store.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "06f2add6749b038117e8944d18041a9d2702a08eceb1561a668498d8a2cdcb16"
+    },
+    {
+      "path": "internal/northbound/webhook.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "1070826831f2581387080b697d8cdb9689520c546dc25e09052b6faa7879761f"
+    },
+    {
+      "path": "internal/northbound/webhook_test.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "07b8dae4b926ecd41043a82d05c9ca950e944353080691b6244f75d5bdecf69e"
+    },
+    {
+      "path": "internal/northbound/worker.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "fb26c618f02f414169ff05205b6a2134943ac096d39f77c670ba63f54b092535"
+    },
+    {
+      "path": "internal/outbox/dispatcher.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "66f1e2a1141cd1f03a8d203dd513048e1db160e3783f7df508c2e889d30d1f5a"
+    },
+    {
+      "path": "internal/outbox/dispatcher_test.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "ef824479f3e8276747a64cc8e3abc1effeeaa183ed09710574947e9380489d49"
+    },
+    {
+      "path": "internal/postgres/ack_retry.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "31f840adf8025dc8ea0e190b61b2c9d6c05c0e983c7e8234c39e050f2939aa08"
+    },
+    {
+      "path": "internal/postgres/delivery.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "46ee2ec36f3130c052cf76da2b2fbb84893e915c053d17752d1d67fe5f0ef626"
+    },
+    {
+      "path": "internal/postgres/delivery_route.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "dd7cd47eec30f3df9ae1dc78e57abda1b44b932a247306324f2d545e67a7ace9"
+    },
+    {
+      "path": "internal/postgres/device.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "df16d65dcffa86c7d52a6cbc571ae4155a912fc965d3f5680c6515f48223631f"
+    },
+    {
+      "path": "internal/postgres/device_delivery.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "7c96b6b1fdda739b1205c662b179eeed483538483b75b53f0c9f4938868559ee"
+    },
+    {
+      "path": "internal/postgres/f26_sequence_collision_integration_test.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "72b92223995831ab0363b34de629e103001caad6fb4b7e0030c1704b5b042803"
+    },
+    {
+      "path": "internal/postgres/f28_sequence_scopes_integration_test.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "db94372dc1c03f4aa7185b8486eb9be7126e8437227ee8362d9d6e4f6bf32186"
+    },
+    {
+      "path": "internal/postgres/installation_write.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "7d62cd8bd8acff9eca31f34c00bbaeab03237819f4a3f2afa064bd287993147d"
+    },
+    {
+      "path": "internal/postgres/outbox.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "a5529e0487aa47128eed6707d2f4582dd4ef9345c57276766919734144373bde"
+    },
+    {
+      "path": "internal/postgres/prepare_delivery.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "b44b7a08fe54c92178829a19f128b77e54b93468e0ec7903df7059462ccb855e"
+    },
+    {
+      "path": "internal/postgres/presence.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "7bba77e3df86b524946188b13866f746fdabf18f970a3a6110d4850d2ba324cf"
+    },
+    {
+      "path": "internal/postgres/presence_integration_test.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "edad379866e99fdecb7ba62e11d556469af3d23f7c24a07ae777e81c47bf9458"
+    },
+    {
+      "path": "internal/postgres/product_pool.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "dc4c49997ef60d269f65fe6c4d51ad16584c723f82b67f8804aacf349ab04675"
+    },
+    {
+      "path": "internal/postgres/repository.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "82a8b48d2a6469fbe22444baefb1bbaf5f317035d14e44aaf3d1cbd1fc4247d7"
+    },
+    {
+      "path": "internal/postgres/repository_integration_test.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "ddc0bd5d372e27282f25df3f59ec1b7bd9f1819cdd5d0924532972dde3248110"
+    },
+    {
+      "path": "internal/postgres/testdata/f26_sequence_collision_pre_fix.go.txt",
+      "license": "AGPL-3.0-only",
+      "sha256": "f2914aed187e1d66487b2eea743e443d811d6b595c5bf02e6da7d79a3a345497"
+    },
+    {
+      "path": "internal/postgres/testdata/f26_sequence_collision_pre_fix.go.txt.license",
+      "license": "AGPL-3.0-only",
+      "sha256": "26e440d87f93a2115324a10d2c014eba1706feee8a51a96d011cafaa9407522a"
+    },
+    {
+      "path": "internal/presence/presence.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "64ff927c057fd0477c9821e44c6b0880359d0d104d8eec53cab38809285e8ad2"
+    },
+    {
+      "path": "internal/productenrollment/contract.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "566b0cfacc32ad00580f46e2be08377af1bfe301ab8ab2fae702cee2d606d2d6"
+    },
+    {
+      "path": "internal/productenrollment/contract_test.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "eb3fa99306c1c77b0f460cf55184a14f696314d91edf3725279dbea890e2b0bb"
+    },
+    {
+      "path": "internal/productenrollment/http.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "f9b506b5eccceddd3f4fbbf417466bcce39cdd217c55d5e57d700b5c3a400099"
+    },
+    {
+      "path": "internal/productenrollment/postgres.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "64209fb728c04086c0832f30479915341f7af99a5c64028c9e06351195b92268"
+    },
+    {
+      "path": "internal/productenrollment/postgres_integration_test.go",
+      "license": "AGPL-3.0-only",
+      "sha256": "ad95255e37f2aaf33c09add38a979030a62b381963a54de9c94f4a0c8625f5c4"
+    },
+    {
+      "path": "internal/referencebackend/http.go",
+      "license": "Apache-2.0",
+      "sha256": "3c103a2695ae881f7a21c88c3037f2c45266e4fa3bfb82d9c4f9753721196dc1"
+    },
+    {
+      "path": "internal/referencebackend/http.go.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "internal/referencebackend/inbox.go",
+      "license": "Apache-2.0",
+      "sha256": "4b868f20dd76eeea83284971af276e7d01a36c51d223f47459a931821b0547ac"
+    },
+    {
+      "path": "internal/referencebackend/inbox.go.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "internal/referencebackend/inbox_test.go",
+      "license": "Apache-2.0",
+      "sha256": "c44d0eab9ee3c5259730a251dc743e7e146ae0e678edea7f195c09ccb457e75c"
+    },
+    {
+      "path": "internal/referencebackend/inbox_test.go.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "licenses/FaceUnlock-LICENSE",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "licenses/Go-LICENSE",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+    },
+    {
+      "path": "licenses/LatinIME-NOTICE",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "d04394c729fc9fda050d5733d8ee11663fb54fe54d94532de968cf85c1cc42fb"
+    },
+    {
+      "path": "licenses/LatinIME-java-NOTICE",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "d04394c729fc9fda050d5733d8ee11663fb54fe54d94532de968cf85c1cc42fb"
+    },
+    {
+      "path": "licenses/aosp-frameworks-base-NOTICE",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "cf4dd7cea5b6bcd2622ddd3529b3c74d16ba2b4db444575bc6f5c33f8a960530"
+    },
+    {
+      "path": "licenses/aosp-sepolicy-NOTICE",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "b47111d28fd993d66e60fcfd547c07b66ace8d7039c75844fd800325128b7fa9"
+    },
+    {
+      "path": "licenses/go/github.com/coder/websocket/v1.8.15/LICENSE.txt",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "cc0975a5f6305145bdd7b41ce9479632fdac3870e6ac4281f28017f18c767c4e"
+    },
+    {
+      "path": "licenses/go/github.com/davecgh/go-spew/v1.1.1/LICENSE",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "1b93a317849ee09d3d7e4f1d20c2b78ddb230b4becb12d7c224c927b9d470251"
+    },
+    {
+      "path": "licenses/go/github.com/jackc/pgpassfile/v1.0.0/LICENSE",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "adb1663fda031df8f4344aa68f299fd87d80353e31339406742ded21dae65702"
+    },
+    {
+      "path": "licenses/go/github.com/jackc/pgservicefile/v0.0.0-20240606120523-5a60cdf6a761/LICENSE",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "fc505773403fe869ed64cc2235cdd13988a427bb7e3a7e7004a3f4b27420f8fc"
+    },
+    {
+      "path": "licenses/go/github.com/jackc/pgx/v5/v5.10.0/LICENSE",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "467f95e074fe23079a5623ed652619682692041b8551da27e3c2ddb9659a1507"
+    },
+    {
+      "path": "licenses/go/github.com/jackc/puddle/v2/v2.2.2/LICENSE",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "2d50e98a4900b4d6457a38d39c1432fdc156fc2f7b365f2e33ec9344acbb0057"
+    },
+    {
+      "path": "licenses/go/github.com/klauspost/compress/v1.18.5/LICENSE",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "0d9e582ee4bff57bf1189c9e514e6da7ce277f9cd3bc2d488b22fbb39a6d87cf"
+    },
+    {
+      "path": "licenses/go/github.com/kr/pretty/v0.3.0/License",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "283c28b781bc7487bd7bcaf453cbd811f5ee8d7ce625cfcf8dcacae6ba1f4bb5"
+    },
+    {
+      "path": "licenses/go/github.com/nats-io/nats.go/v1.53.1/LICENSE",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "licenses/go/github.com/nats-io/nkeys/v0.4.15/LICENSE",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "licenses/go/github.com/nats-io/nuid/v1.0.1/LICENSE",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "licenses/go/github.com/pmezard/go-difflib/v1.0.0/LICENSE",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "2eb550be6801c1ea434feba53bf6d12e7c71c90253e0a9de4a4f46cf88b56477"
+    },
+    {
+      "path": "licenses/go/github.com/stretchr/objx/v0.1.0/LICENSE",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "b2663894033a05fd80261176cd8da1d72546e25842d5c1abcc852ca23b6b61b0"
+    },
+    {
+      "path": "licenses/go/github.com/stretchr/testify/v1.11.1/LICENSE",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "f8e536c1c7b695810427095dc85f5f80d44ff7c10535e8a9486cf393e2599189"
+    },
+    {
+      "path": "licenses/go/golang.org/x/crypto/v0.49.0/LICENSE",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+    },
+    {
+      "path": "licenses/go/golang.org/x/crypto/v0.49.0/PATENTS",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "96f408bfae65bf137fc2525d3ecb030271c50c1e90799f87abf8846d8dd505cc"
+    },
+    {
+      "path": "licenses/go/golang.org/x/mod/v0.33.0/LICENSE",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+    },
+    {
+      "path": "licenses/go/golang.org/x/mod/v0.33.0/PATENTS",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "96f408bfae65bf137fc2525d3ecb030271c50c1e90799f87abf8846d8dd505cc"
+    },
+    {
+      "path": "licenses/go/golang.org/x/net/v0.51.0/LICENSE",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+    },
+    {
+      "path": "licenses/go/golang.org/x/net/v0.51.0/PATENTS",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "96f408bfae65bf137fc2525d3ecb030271c50c1e90799f87abf8846d8dd505cc"
+    },
+    {
+      "path": "licenses/go/golang.org/x/sync/v0.20.0/LICENSE",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+    },
+    {
+      "path": "licenses/go/golang.org/x/sync/v0.20.0/PATENTS",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "96f408bfae65bf137fc2525d3ecb030271c50c1e90799f87abf8846d8dd505cc"
+    },
+    {
+      "path": "licenses/go/golang.org/x/sys/v0.42.0/LICENSE",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+    },
+    {
+      "path": "licenses/go/golang.org/x/sys/v0.42.0/PATENTS",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "96f408bfae65bf137fc2525d3ecb030271c50c1e90799f87abf8846d8dd505cc"
+    },
+    {
+      "path": "licenses/go/golang.org/x/term/v0.41.0/LICENSE",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+    },
+    {
+      "path": "licenses/go/golang.org/x/term/v0.41.0/PATENTS",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "96f408bfae65bf137fc2525d3ecb030271c50c1e90799f87abf8846d8dd505cc"
+    },
+    {
+      "path": "licenses/go/golang.org/x/text/v0.35.0/LICENSE",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+    },
+    {
+      "path": "licenses/go/golang.org/x/text/v0.35.0/PATENTS",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "96f408bfae65bf137fc2525d3ecb030271c50c1e90799f87abf8846d8dd505cc"
+    },
+    {
+      "path": "licenses/go/golang.org/x/tools/v0.42.0/LICENSE",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+    },
+    {
+      "path": "licenses/go/golang.org/x/tools/v0.42.0/PATENTS",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "96f408bfae65bf137fc2525d3ecb030271c50c1e90799f87abf8846d8dd505cc"
+    },
+    {
+      "path": "licenses/go/gopkg.in/check.v1/v1.0.0-20201130134442-10cb98267c6c/LICENSE",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "69ce77f2b1c9c608d27f2d749b0e7d0c13960ed3b0dc07b973ac940e362e5d9c"
+    },
+    {
+      "path": "licenses/go/gopkg.in/yaml.v3/v3.0.1/LICENSE",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "d18f6323b71b0b768bb5e9616e36da390fbd39369a81807cca352de4e4e6aa0b"
+    },
+    {
+      "path": "licenses/go/gopkg.in/yaml.v3/v3.0.1/NOTICE",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "f6c2dd3a67b576eafb89b80200b8b1627230bf3821a0c14cb99a22ac19107d00"
+    },
+    {
+      "path": "licenses/maven/com.google.guava/failureaccess/1.0.3/failureaccess-1.0.3-LICENSE",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "licenses/maven/com.google.guava/failureaccess/1.0.3/failureaccess-1.0.3-sources-LICENSE",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "licenses/maven/com.google.guava/guava/33.4.8-jre/guava-33.4.8-jre-LICENSE",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "licenses/maven/com.google.guava/guava/33.4.8-jre/guava-33.4.8-jre-sources-LICENSE",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "licenses/maven/javax.annotation/javax.annotation-api/1.3.2/javax.annotation-api-1.3.2-LICENSE.txt",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "a4c80869daf4350b6773bd5e6ee1d0a6cc52b63db3a3d2dc20961b0cdd272a5c"
+    },
+    {
+      "path": "licenses/maven/javax.annotation/javax.annotation-api/1.3.2/javax.annotation-api-1.3.2-sources-LICENSE.txt",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "a4c80869daf4350b6773bd5e6ee1d0a6cc52b63db3a3d2dc20961b0cdd272a5c"
+    },
+    {
+      "path": "licenses/maven/junit/junit/4.13.2/junit-4.13.2-LICENSE-junit.txt",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "9648bb2891b9813970bddb68d4be8a5e6ec8280d0180a53dfb29236b579c55bb"
+    },
+    {
+      "path": "licenses/maven/junit/junit/4.13.2/junit-4.13.2-sources-LICENSE-junit.txt",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "9648bb2891b9813970bddb68d4be8a5e6ec8280d0180a53dfb29236b579c55bb"
+    },
+    {
+      "path": "licenses/maven/org.bouncycastle/bcprov-jdk18on/1.81/bcprov-jdk18on-1.81-sources-LICENSE.java",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "4329601171ae4473f51e71c2e7f7ad873085ef3487828845cf760e39d6948715"
+    },
+    {
+      "path": "licenses/maven/org.bouncycastle/bcprov-jdk18on/1.81/bcprov-jdk18on-1.81-sources-NoticeReference.java",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "a5e3b032b68fe11e514be212a66321e8c8f07f4b8d44fdcee9925b384e9ce841"
+    },
+    {
+      "path": "licenses/maven/org.hamcrest/hamcrest-core/1.3/hamcrest-core-1.3-LICENSE.txt",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "1cde867cab5c8e842929da5391cef98b4017314822270e934e8e2eef3767c666"
+    },
+    {
+      "path": "migrations/000001_init.sql",
+      "license": "AGPL-3.0-only",
+      "sha256": "e0cb3e77f7c0cd18937caee49debafa19578af75dd2ff2ff38d2cf4c2d5fe0cd"
+    },
+    {
+      "path": "migrations/000001_init.sql.license",
+      "license": "AGPL-3.0-only",
+      "sha256": "59751c41f7e76418abdaba8a6af77d776f322f3228a1528e213aa1f71945d78c"
+    },
+    {
+      "path": "migrations/000002_outbox_leases.sql",
+      "license": "AGPL-3.0-only",
+      "sha256": "49cb62d256e93d52871964dd7a1bcb47aca58d01a2337a59317ed08dc25c77c6"
+    },
+    {
+      "path": "migrations/000002_outbox_leases.sql.license",
+      "license": "AGPL-3.0-only",
+      "sha256": "59751c41f7e76418abdaba8a6af77d776f322f3228a1528e213aa1f71945d78c"
+    },
+    {
+      "path": "migrations/000003_delivery_ack.sql",
+      "license": "AGPL-3.0-only",
+      "sha256": "6df22035bd20a2854e805c2c66864f11729866a05960abaa2c6e125136870052"
+    },
+    {
+      "path": "migrations/000003_delivery_ack.sql.license",
+      "license": "AGPL-3.0-only",
+      "sha256": "59751c41f7e76418abdaba8a6af77d776f322f3228a1528e213aa1f71945d78c"
+    },
+    {
+      "path": "migrations/000004_delivery_sequence.sql",
+      "license": "AGPL-3.0-only",
+      "sha256": "9b831ac89bda9153aa40b5ffe04fd53280682617ab8bf8c26e36335f914a9a26"
+    },
+    {
+      "path": "migrations/000004_delivery_sequence.sql.license",
+      "license": "AGPL-3.0-only",
+      "sha256": "59751c41f7e76418abdaba8a6af77d776f322f3228a1528e213aa1f71945d78c"
+    },
+    {
+      "path": "migrations/000005_devices.sql",
+      "license": "AGPL-3.0-only",
+      "sha256": "f1337492e2a86d3596edfcde1a7f1d9e78e731ae9346ac5aaefdcb48942f031e"
+    },
+    {
+      "path": "migrations/000005_devices.sql.license",
+      "license": "AGPL-3.0-only",
+      "sha256": "59751c41f7e76418abdaba8a6af77d776f322f3228a1528e213aa1f71945d78c"
+    },
+    {
+      "path": "migrations/000006_device_sequence.sql",
+      "license": "AGPL-3.0-only",
+      "sha256": "7e981dc9c23288c447561548a936d5adc7758a7e55dc070a2c69b5fd9ad00f6c"
+    },
+    {
+      "path": "migrations/000006_device_sequence.sql.license",
+      "license": "AGPL-3.0-only",
+      "sha256": "59751c41f7e76418abdaba8a6af77d776f322f3228a1528e213aa1f71945d78c"
+    },
+    {
+      "path": "migrations/000007_delivery_device.sql",
+      "license": "AGPL-3.0-only",
+      "sha256": "1303c877aa9e6fba21a7fab7cc6d1c139c9c31fb7e6b5e939e99a1d4b7a792de"
+    },
+    {
+      "path": "migrations/000007_delivery_device.sql.license",
+      "license": "AGPL-3.0-only",
+      "sha256": "59751c41f7e76418abdaba8a6af77d776f322f3228a1528e213aa1f71945d78c"
+    },
+    {
+      "path": "migrations/000008_device_presence.sql",
+      "license": "AGPL-3.0-only",
+      "sha256": "19fdabe37a6bf71a9ab7cbc8c69ed57e27c82e33d93e0ebc712c5dc4c36bfaef"
+    },
+    {
+      "path": "migrations/000008_device_presence.sql.license",
+      "license": "AGPL-3.0-only",
+      "sha256": "59751c41f7e76418abdaba8a6af77d776f322f3228a1528e213aa1f71945d78c"
+    },
+    {
+      "path": "migrations/000009_delivery_ack_retry.sql",
+      "license": "AGPL-3.0-only",
+      "sha256": "ae214bc90de088d3ef3fdad0f13f4649d57e6230e439b48c1480c459e1bb9184"
+    },
+    {
+      "path": "migrations/000009_delivery_ack_retry.sql.license",
+      "license": "AGPL-3.0-only",
+      "sha256": "59751c41f7e76418abdaba8a6af77d776f322f3228a1528e213aa1f71945d78c"
+    },
+    {
+      "path": "migrations/000010_delivery_retry_identity.sql",
+      "license": "AGPL-3.0-only",
+      "sha256": "369749809a5f1d694f8e13c204d62ef604d656e5cc0a83327a24581db625ad23"
+    },
+    {
+      "path": "migrations/000010_delivery_retry_identity.sql.license",
+      "license": "AGPL-3.0-only",
+      "sha256": "59751c41f7e76418abdaba8a6af77d776f322f3228a1528e213aa1f71945d78c"
+    },
+    {
+      "path": "migrations/000011_delivery_sequence_scopes.sql",
+      "license": "AGPL-3.0-only",
+      "sha256": "f5a390060565a56b0bd5e3ad437bb301287a981713147c29c67d5c0eb206a19a"
+    },
+    {
+      "path": "migrations/000011_delivery_sequence_scopes.sql.license",
+      "license": "AGPL-3.0-only",
+      "sha256": "59751c41f7e76418abdaba8a6af77d776f322f3228a1528e213aa1f71945d78c"
+    },
+    {
+      "path": "migrations/000012_product_enrollment.sql",
+      "license": "AGPL-3.0-only",
+      "sha256": "81a2f81833328eb9c23568576428d98d7349ccbc7ee3db0366cf829885244fc0"
+    },
+    {
+      "path": "migrations/000012_product_enrollment.sql.license",
+      "license": "AGPL-3.0-only",
+      "sha256": "59751c41f7e76418abdaba8a6af77d776f322f3228a1528e213aa1f71945d78c"
+    },
+    {
+      "path": "migrations/000013_northbound.sql",
+      "license": "AGPL-3.0-only",
+      "sha256": "2eb0f5b0f4e0041331628433d9e92e116816e2c806010f18fd97ffeef001971c"
+    },
+    {
+      "path": "migrations/000013_northbound.sql.license",
+      "license": "AGPL-3.0-only",
+      "sha256": "59751c41f7e76418abdaba8a6af77d776f322f3228a1528e213aa1f71945d78c"
+    },
+    {
+      "path": "protocol/device.proto",
+      "license": "CC-BY-4.0",
+      "sha256": "e1697bd52da419199e9764b0c8702fa1dc646588c99d6212d39d274822713c4c"
+    },
+    {
+      "path": "reference/SystemPushDemo/Android.bp",
+      "license": "Apache-2.0",
+      "sha256": "608390705effb417b203203b10d233c1d396be246c39029d545f82d6f8e4b541"
+    },
+    {
+      "path": "reference/SystemPushDemo/AndroidManifest.xml",
+      "license": "Apache-2.0 --",
+      "sha256": "b7e263f888ea495d3e3e6568a7290e5b684218c091b1cd765f4a02cc52c670a8"
+    },
+    {
+      "path": "reference/SystemPushDemo/README.md",
+      "license": "CC-BY-4.0 --",
+      "sha256": "7f2e1a4ca7603aa73e8c351e0a460f0ac000dd56cc0cf4d669cbd2de3b8ddb81"
+    },
+    {
+      "path": "reference/SystemPushDemo/src/com/pushservice/p5e2e/LabState.java",
+      "license": "Apache-2.0",
+      "sha256": "52af974c8d4f4766e8268c7e7ffeedab67c45ba7b366f0b125a688af41c6583c"
+    },
+    {
+      "path": "reference/SystemPushDemo/src/com/pushservice/p5e2e/MainActivity.java",
+      "license": "Apache-2.0",
+      "sha256": "0f4ba9545841c1750ff58deceb1170a5c77cf54b07af3b058aacf0a7e545a938"
+    },
+    {
+      "path": "reference/SystemPushDemo/tests/com/pushservice/p5e2e/LabStateTest.java",
+      "license": "Apache-2.0",
+      "sha256": "9200c0142ec006fa53651e77cce8804ed43a91fb0238d71e140d4660ad089df5"
+    },
+    {
+      "path": "sdk/README.md",
+      "license": "CC-BY-4.0 --",
+      "sha256": "ed2b9a064aba006b5c0545f690d85d9428387a957abc8a6a6590009872329eb5"
+    },
+    {
+      "path": "sdk/android/Android.bp",
+      "license": "Apache-2.0",
+      "sha256": "d05dc5f6bc8f5af07d449b6f5b8023f7d69e1a43cbf123f18dac7e7d41ed3b53"
+    },
+    {
+      "path": "sdk/android/AndroidManifest.xml",
+      "license": "Apache-2.0 --",
+      "sha256": "78a9f6ee6b850272531bca41b7f861ba4266e962984940558af6c0f39cddf379"
+    },
+    {
+      "path": "sdk/android/build.gradle",
+      "license": "Apache-2.0",
+      "sha256": "812a43ec9d034379ca651b502a7819b00ebe2a5d4055caba4a6ccfce39a4b597"
+    },
+    {
+      "path": "sdk/android/consumer-rules.pro",
+      "license": "Apache-2.0",
+      "sha256": "ad6cc1f65cae824721d3fc5068ce3a6592fbbb2db440827277a8c270898bbf8d"
+    },
+    {
+      "path": "sdk/android/consumer-rules.pro.license",
+      "license": "Apache-2.0",
+      "sha256": "2ff69c6784fc95a65f3ebc7b737326583e8eec2f2294885b49a4550fd33c72d6"
+    },
+    {
+      "path": "sdk/android/src/main/AndroidManifest.xml",
+      "license": "Apache-2.0 --",
+      "sha256": "0a7a6252a9a0ee264677d37a4a32640b1de7dfdc7a98117ec67144d3ddaef28b"
+    },
+    {
+      "path": "sdk/android/src/main/java/org/systempush/sdk/Config.java",
+      "license": "Apache-2.0",
+      "sha256": "01069ccaed0a2459a16e09eca27e9847aeb2e52850902b32437ac00183979480"
+    },
+    {
+      "path": "sdk/android/src/main/java/org/systempush/sdk/HttpsGrantProvider.java",
+      "license": "Apache-2.0",
+      "sha256": "b71db0e687a08b0759058b7f2771f5845d935b18efcd4a8347ebd9ccbe556493"
+    },
+    {
+      "path": "sdk/android/src/main/java/org/systempush/sdk/NativeProvider.java",
+      "license": "Apache-2.0",
+      "sha256": "c353f662af11bc4d77efb85507955b2d0fca43bafb019f6721fff541524ca65a"
+    },
+    {
+      "path": "sdk/android/src/main/java/org/systempush/sdk/Provider.java",
+      "license": "Apache-2.0",
+      "sha256": "6a3eb2afaec6ea13b91eeea93aa83263170e08ec5bc21dbcc573f966f75cf0f0"
+    },
+    {
+      "path": "sdk/android/src/main/java/org/systempush/sdk/PushException.java",
+      "license": "Apache-2.0",
+      "sha256": "38726470fc6401642478decfa8c32c121375ed2300519d1a0b8fc0b16cc12691"
+    },
+    {
+      "path": "sdk/android/src/main/java/org/systempush/sdk/SystemPush.java",
+      "license": "Apache-2.0",
+      "sha256": "9e3310b872aa3d6d22be2de9025f03546aeab75a3a460e4f0202b5573f79f809"
+    },
+    {
+      "path": "sdk/android/src/test/java/android/app/push/SystemPushManager.java",
+      "license": "Apache-2.0",
+      "sha256": "dd45805f1b89a272ecc184ac46364f2be445ad5115fce976a1ecff5b24ca0d63"
+    },
+    {
+      "path": "sdk/android/src/test/java/org/systempush/sdk/ClientTest.java",
+      "license": "Apache-2.0",
+      "sha256": "3e31b8cb96ba863bbb366cda7d616e90172873ad4f3172b9b8f940976101458a"
+    },
+    {
+      "path": "sdk/android/src/test/java/org/systempush/sdk/NativeProviderTest.java",
+      "license": "Apache-2.0",
+      "sha256": "bb65930d2ced942fed0c89acc36813f146b8acb0d6c2f1d81d111663be82cb80"
+    },
+    {
+      "path": "sdk/backend/LICENSE",
+      "license": "original license/notice text; not relicensed",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "sdk/backend/api.go",
+      "license": "Apache-2.0",
+      "sha256": "21c9ad4e11e731d8a45d722ced485235a07cc2e0b6cb8668fcd408bc60e9f035"
+    },
+    {
+      "path": "sdk/backend/api_test.go",
+      "license": "Apache-2.0",
+      "sha256": "c1b7aecbc56adb9eba14f0a29e0c1ea4c782d50831a30d04250d3927b6a8e8bd"
+    },
+    {
+      "path": "sdk/backend/client.go",
+      "license": "Apache-2.0",
+      "sha256": "0665a32058eb267fac8971d889e53fdd550bb4b749ccd1bb1de3de1ed01d0968"
+    },
+    {
+      "path": "sdk/backend/client_test.go",
+      "license": "Apache-2.0",
+      "sha256": "d0e06f443355445ead970351e5e5fbc7f4cb50440cdf45f46792e34e1e7f37ae"
+    },
+    {
+      "path": "sdk/backend/handler.go",
+      "license": "Apache-2.0",
+      "sha256": "464ff39f2e278e99ab673410f64a1e526cfc271dcf8481973d7e4d660f868d22"
+    },
+    {
+      "path": "sdk/backend/handler_test.go",
+      "license": "Apache-2.0",
+      "sha256": "26c7e8af926c22046f44fa47d12a1190da1db8646df69e881b5d4cbf057dece6"
+    },
+    {
+      "path": "sdk/backend/models.go",
+      "license": "Apache-2.0",
+      "sha256": "bc909e879e8a643dccf86c6a90234334f29dbbbc2ab7aba36bf0c2c9c9fb779c"
+    },
+    {
+      "path": "sdk/backend/webhook.go",
+      "license": "Apache-2.0",
+      "sha256": "b551e5cd82b2488ed369dbf2e3707bdc92fc86b5ecc5a308794cba5ddc3e7a2c"
+    },
+    {
+      "path": "sdk/build.gradle",
+      "license": "Apache-2.0",
+      "sha256": "ee50f83cdf7c64ab2994d42f805aaf3643162f62628e17004af1dac56b393c1b"
+    },
+    {
+      "path": "sdk/gradle-plugin/build.gradle",
+      "license": "Apache-2.0",
+      "sha256": "42905da75ea51f1ee819df13add01aec065bc2426ade616f313b951af1b20750"
+    },
+    {
+      "path": "sdk/gradle-plugin/settings.gradle",
+      "license": "Apache-2.0",
+      "sha256": "94e06787c577a9d14b3a7960e98f7823d19fcb5ad0a2d1f50ed29a5d4dcc624b"
+    },
+    {
+      "path": "sdk/gradle-plugin/src/main/groovy/org/systempush/gradle/SystemPushPlugin.groovy",
+      "license": "Apache-2.0",
+      "sha256": "9a7a9307ed6442cf10e925fff3ce97ca68dd100e31f6b1c50ac2141f9ddb708a"
+    },
+    {
+      "path": "sdk/gradle-plugin/src/test/groovy/org/systempush/gradle/GenerateTest.groovy",
+      "license": "Apache-2.0",
+      "sha256": "7baa6c5c559274214ffe2b36afd7bf3320b7ae60a885920dfd4694218b8f73c4"
+    },
+    {
+      "path": "sdk/gradle.properties",
+      "license": "Apache-2.0",
+      "sha256": "0d322b3b44dc169fa40e1a2a2a7552a476382505b0a090cea2c00282db3a5f0d"
+    },
+    {
+      "path": "sdk/integration-app/build.gradle",
+      "license": "Apache-2.0",
+      "sha256": "59e31f41db029be447c791a988c096c2fbb84a4cf532263197f0904b5ad90960"
+    },
+    {
+      "path": "sdk/integration-app/src/main/AndroidManifest.xml",
+      "license": "Apache-2.0 --",
+      "sha256": "7263e4bfbb2e1023b70c5c68033b06e882431f761c9d8971513dd5609be12137"
+    },
+    {
+      "path": "sdk/integration-app/src/main/java/org/systempush/integration/MainActivity.java",
+      "license": "Apache-2.0",
+      "sha256": "b31d4f2cd389a7aee69ebc99ca90fe610f986a45f37cc68538e248367a732c5e"
+    },
+    {
+      "path": "sdk/integration-app/system-push.json",
+      "license": "Apache-2.0",
+      "sha256": "82e1eb87181d4fde04eb5744c630bd0c7b409082332a196567d39183d176e6e3"
+    },
+    {
+      "path": "sdk/integration-app/system-push.json.license",
+      "license": "Apache-2.0",
+      "sha256": "2ff69c6784fc95a65f3ebc7b737326583e8eec2f2294885b49a4550fd33c72d6"
+    },
+    {
+      "path": "sdk/settings.gradle",
+      "license": "Apache-2.0",
+      "sha256": "15f385406ae8c4f739acf4f1f02c2429e46dbd9eb56bd02dc79bfd5180ea1c34"
+    },
+    {
+      "path": "tools/verification/evidence_runner.py",
+      "license": "Apache-2.0",
+      "sha256": "0fbafd30483378592afd48452f515bfe52f8d087b3d0c944e229d021b12f321f"
+    },
+    {
+      "path": "tools/verification/evidence_runner.py.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "tools/verification/test_evidence_runner.py",
+      "license": "Apache-2.0",
+      "sha256": "0dd1a9eb1d6ad25e7d1ebf927162b9fcff9336f977dd8608065ad8175da2b910"
+    },
+    {
+      "path": "tools/verification/test_evidence_runner.py.license",
+      "license": "Apache-2.0",
+      "sha256": "60e2a432ac2d5dfd1b38714bb758b4da5d01626321a9a26fc46a908fdfba3f00"
+    },
+    {
+      "path": "tools/verification/testvector/README.md",
+      "license": "CC-BY-4.0 --",
+      "sha256": "acbc942fd147acce65321f5d49c61f5dcb35870cdebef0f7e5cbcfbaa4ccdef0"
+    },
+    {
+      "path": "tools/verification/testvector/main.go",
+      "license": "Apache-2.0",
+      "sha256": "4b4b4f3f9cccf448456f12ece195c8cefc4c66262e2e8853b6346a12f81de44e"
+    },
+    {
+      "path": "tools/verification/testvector/verify.py",
+      "license": "Apache-2.0",
+      "sha256": "76d16cc387544add6af50e40ce016979b3dccbf4e69362ce929830ec518f0782"
+    }
+  ]
+}

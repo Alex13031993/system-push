@@ -1,0 +1,95 @@
+- name: Deploy one approved fresh recovery release
+  hosts: recovery
+  gather_facts: false
+  vars:
+    root: /opt/system-push-recovery
+  tasks:
+    - ansible.builtin.import_tasks: operator-checks.yml
+    - name: Validate local archives and inspect tracked source before transfer
+      ansible.builtin.command:
+        argv: [python3, "{{ playbook_dir }}/release_check.py", "{{ source_archive }}", "{{ source_archive_sha256 }}", "{{ image_archive }}", "{{ image_archive_sha256 }}"]
+      delegate_to: localhost
+      changed_when: false
+    - name: Identify operator-owned local secret file
+      ansible.builtin.stat:
+        path: "{{ secret_file }}"
+        checksum_algorithm: sha256
+      delegate_to: localhost
+      register: new_secret
+      no_log: true
+    - name: Validate local secret before any remote persistent writes
+      ansible.builtin.command:
+        argv: [python3, "{{ playbook_dir }}/recovery_guard.py", secret, "{{ secret_file }}"]
+      delegate_to: localhost
+      changed_when: false
+      no_log: true
+    - ansible.builtin.import_tasks: common.yml
+    - name: Reject changed release before writing remote files
+      become: true
+      ansible.builtin.script:
+        cmd: >-
+          recovery_guard.py identity {{ release_sha | quote }} {{ source_archive_sha256 | quote }}
+          {{ image_archive_sha256 | quote }} {{ app_image | quote }} {{ postgres_image | quote }}
+          {{ nats_image | quote }} {{ caddy_image | quote }}
+      changed_when: false
+    - name: Create private deployment directory
+      ansible.builtin.file:
+        path: "{{ root }}"
+        state: directory
+        owner: opsadmin
+        mode: '0700'
+      become: true
+    - name: Transfer source archive
+      ansible.builtin.copy:
+        src: "{{ source_archive }}"
+        dest: "{{ root }}/source.tar"
+        mode: '0600'
+    - name: Transfer image archive
+      ansible.builtin.copy:
+        src: "{{ image_archive }}"
+        dest: "{{ root }}/images.tar"
+        mode: '0600'
+    - name: Extract only first release
+      ansible.builtin.unarchive:
+        src: "{{ root }}/source.tar"
+        dest: "{{ root }}"
+        remote_src: true
+        creates: "{{ root }}/deployment/server/compose.recovery.yaml"
+    - name: Check existing secret identity before copying
+      ansible.builtin.stat:
+        path: "{{ root }}/recovery.env"
+        checksum_algorithm: sha256
+      register: old_secret
+      no_log: true
+    - name: Reject credential changes on same release
+      ansible.builtin.assert:
+        that:
+          - not old_secret.stat.exists or old_secret.stat.checksum == new_secret.stat.checksum
+      no_log: true
+    - name: Preserve new credentials across repeated deployments
+      ansible.builtin.copy:
+        src: "{{ secret_file }}"
+        dest: "{{ root }}/recovery.env"
+        mode: '0600'
+      no_log: true
+    - name: Write non-secret locked image configuration
+      ansible.builtin.copy:
+        dest: "{{ root }}/images.env"
+        mode: '0600'
+        content: |
+          RECOVERY_SUBNET={{ recovery_subnet }}
+          RECOVERY_APP_IMAGE={{ app_image }}
+          RECOVERY_POSTGRES_IMAGE={{ postgres_image }}
+          RECOVERY_NATS_IMAGE={{ nats_image }}
+          RECOVERY_CADDY_IMAGE={{ caddy_image }}
+    - name: Load exact image archive and validate before starting own project
+      become: true
+      ansible.builtin.script:
+        cmd: >-
+          recovery_guard.py deploy {{ release_sha | quote }} {{ source_archive_sha256 | quote }}
+          {{ image_archive_sha256 | quote }} {{ app_image | quote }} {{ postgres_image | quote }}
+          {{ nats_image | quote }} {{ caddy_image | quote }}
+      register: rollout
+      changed_when: "'CREATED' in rollout.stdout"
+      no_log: true
+    - ansible.builtin.import_tasks: verify-tasks.yml

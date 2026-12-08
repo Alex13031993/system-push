@@ -1,0 +1,10 @@
+System Push unpublished source candidate, 2026-12-08.
+Owner-approved original-component licenses are mapped in LICENSE.md; unknown rights remain unassigned.
+Existing file-level third-party licenses and copyright notices remain applicable.
+AOSP/crDroid-derived material and build patches are identified in aosp/baselines.json.
+Available third-party license texts are retained in licenses/.
+Export changes: demonstration installation ID substituted in a test app/patch;
+private infrastructure hostname replaced in Ansible templates; documentation work
+paths/internal historical evidence links replaced by public guidance. No protocol,
+API, crypto, schema or production behavior was intentionally changed.
+Source header ownership/attribution and complete transitive notices require owner review.

@@ -1,0 +1,51 @@
+name: system-push-recovery
+x-recovery: &recovery
+  logging:
+    driver: json-file
+    options: {max-size: "10m", max-file: "3"}
+  cpus: 0.25
+  mem_limit: 192m
+services:
+  postgres:
+    <<: *recovery
+    image: ${RECOVERY_POSTGRES_IMAGE:?immutable image ID required}
+    pull_policy: never
+    cpus: 0.50
+    mem_limit: 512m
+  nats:
+    <<: *recovery
+    image: ${RECOVERY_NATS_IMAGE:?immutable image ID required}
+    pull_policy: never
+    mem_limit: 256m
+    environment:
+      NATS_MAX_FILE_STORE: 2GB
+      NATS_MAX_MEM_STORE: 64MB
+  gateway-01:
+    <<: *recovery
+    image: ${RECOVERY_APP_IMAGE:?immutable image ID required}
+    pull_policy: never
+    build: !reset null
+  gateway-02:
+    <<: *recovery
+    image: ${RECOVERY_APP_IMAGE:?immutable image ID required}
+    pull_policy: never
+    build: !reset null
+  outbox-worker:
+    <<: *recovery
+    image: ${RECOVERY_APP_IMAGE:?immutable image ID required}
+    pull_policy: never
+    build: !reset null
+  caddy:
+    <<: *recovery
+    image: ${RECOVERY_CADDY_IMAGE:?immutable image ID required}
+    pull_policy: never
+    mem_limit: 128m
+    environment:
+      PUSH_SITE_ADDRESS: http://localhost
+    ports: !override
+      - "127.0.0.1:8088:80"
+networks:
+  push_private:
+    ipam:
+      config: !override
+        - subnet: ${RECOVERY_SUBNET:?operator-approved non-overlapping subnet required}

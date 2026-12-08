@@ -1,0 +1,21 @@
+- name: Validate explicit release contract
+  ansible.builtin.assert:
+    that:
+      - source_archive is match('^/')
+      - image_archive is match('^/')
+      - secret_file is match('^/')
+      - min_available_memory_mb | int > 0
+      - min_available_disk_bytes | int > 0
+      - recovery_subnet is match('^[0-9.]+/[0-9]+$')
+      - release_sha is match('^[0-9a-f]{40}$')
+      - source_archive_sha256 is match('^[0-9a-f]{64}$')
+      - image_archive_sha256 is match('^[0-9a-f]{64}$')
+      - app_image is match('^sha256:[0-9a-f]{64}$')
+      - postgres_image is match('^sha256:[0-9a-f]{64}$')
+      - nats_image is match('^sha256:[0-9a-f]{64}$')
+      - caddy_image is match('^sha256:[0-9a-f]{64}$')
+      - expected_machine_id is match('^[0-9a-f]{32}$')
+      - preserved_containers | length >= 2
+      - base_image_identities | length == 2
+      - base_image_identities[0] is match('^.+@sha256:[0-9a-f]{64}$')
+      - base_image_identities[1] is match('^.+@sha256:[0-9a-f]{64}$')

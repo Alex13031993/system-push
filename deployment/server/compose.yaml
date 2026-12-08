@@ -1,0 +1,129 @@
+name: push-service
+
+x-push-common: &push-common
+  image: ${PUSH_IMAGE:-push-service:local}
+  build:
+    context: ../..
+    dockerfile: deployment/server/Dockerfile
+  restart: ${PUSH_RESTART_POLICY:-unless-stopped}
+  networks:
+    - push_private
+  depends_on:
+    postgres:
+      condition: service_healthy
+    nats:
+      condition: service_started
+
+x-api-env: &api-env
+  HTTP_ADDR: ${HTTP_ADDR:-:8080}
+  DATABASE_URL: ${DATABASE_URL:?DATABASE_URL must be set}
+  NATS_URL: ${NATS_URL:-nats://nats:4222}
+  GATEWAY_PRESENCE_TTL: ${GATEWAY_PRESENCE_TTL:-45s}
+  PUSH_HEARTBEAT_MIN: ${PUSH_HEARTBEAT_MIN:-30s}
+  PUSH_HEARTBEAT_RECOMMENDED: ${PUSH_HEARTBEAT_RECOMMENDED:-5m}
+  PUSH_HEARTBEAT_MAX: ${PUSH_HEARTBEAT_MAX:-30m}
+  PUSH_HEARTBEAT_POLICY_VERSION: ${PUSH_HEARTBEAT_POLICY_VERSION:-1}
+
+services:
+  postgres:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-push_service}
+      POSTGRES_USER: ${POSTGRES_USER:-push_service}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD must be set}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      # Fresh volumes only: PostgreSQL applies *.sql in lexical order.
+      - ../../migrations:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - pg_isready -U "$${POSTGRES_USER}" -d "$${POSTGRES_DB}"
+      interval: 5s
+      timeout: 5s
+      retries: 20
+      start_period: 5s
+    networks:
+      - push_private
+
+  nats:
+    image: nats:2.11-alpine
+    restart: unless-stopped
+    command:
+      - --config
+      - /etc/nats/nats-server.conf
+    environment:
+      NATS_MAX_FILE_STORE: ${NATS_MAX_FILE_STORE:-10GB}
+      NATS_MAX_MEM_STORE: ${NATS_MAX_MEM_STORE:-256MB}
+    volumes:
+      - ./nats-server.conf:/etc/nats/nats-server.conf:ro
+      - nats_data:/data
+    networks:
+      - push_private
+
+  gateway-01:
+    <<: *push-common
+    command: ["/usr/local/bin/push-api"]
+    environment:
+      <<: *api-env
+      GATEWAY_ID: gateway-01
+    healthcheck:
+      test: ["CMD", "curl", "--fail", "--silent", "http://127.0.0.1:8080/healthz"]
+      interval: 10s
+      timeout: 3s
+      retries: 10
+
+  gateway-02:
+    <<: *push-common
+    command: ["/usr/local/bin/push-api"]
+    environment:
+      <<: *api-env
+      GATEWAY_ID: gateway-02
+    healthcheck:
+      test: ["CMD", "curl", "--fail", "--silent", "http://127.0.0.1:8080/healthz"]
+      interval: 10s
+      timeout: 3s
+      retries: 10
+
+  outbox-worker:
+    <<: *push-common
+    command: ["/usr/local/bin/push-outbox"]
+    environment:
+      DATABASE_URL: ${DATABASE_URL:?DATABASE_URL must be set}
+      NATS_URL: ${NATS_URL:-nats://nats:4222}
+      WORKER_ID: ${WORKER_ID:-outbox-worker-01}
+      OUTBOX_POLL_INTERVAL: ${OUTBOX_POLL_INTERVAL:-250ms}
+      DEVICE_ACK_TIMEOUT: ${DEVICE_ACK_TIMEOUT:-30s}
+      DEVICE_ACK_RETRY_INTERVAL: ${DEVICE_ACK_RETRY_INTERVAL:-5s}
+      DEVICE_ACK_RETRY_BATCH: ${DEVICE_ACK_RETRY_BATCH:-100}
+
+  caddy:
+    image: caddy:2.10-alpine
+    restart: unless-stopped
+    depends_on:
+      gateway-01:
+        condition: service_healthy
+      gateway-02:
+        condition: service_healthy
+    environment:
+      PUSH_SITE_ADDRESS: ${PUSH_SITE_ADDRESS:-http://localhost}
+    ports:
+      - "${PUSH_HTTP_PORT:-8088}:80"
+      - "${PUSH_HTTPS_PORT:-8443}:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    networks:
+      - push_private
+
+volumes:
+  postgres_data:
+  nats_data:
+  caddy_data:
+  caddy_config:
+
+networks:
+  push_private:
+    driver: bridge

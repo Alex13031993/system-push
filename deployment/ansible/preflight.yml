@@ -1,0 +1,6 @@
+- name: System Push read-only recovery preflight
+  hosts: recovery
+  gather_facts: false
+  tasks:
+    - ansible.builtin.import_tasks: operator-checks.yml
+    - ansible.builtin.import_tasks: common.yml

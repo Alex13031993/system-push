@@ -1,0 +1,39 @@
+# This listener is published on host loopback only by compose.product-lab.yaml.
+# Existing outer TLS edge must retain its source allowlist and exact public routes.
+{
+    auto_https off
+    admin off
+}
+:80 {
+    request_body {
+        max_size 64KB
+    }
+    @device {
+        method GET
+        path /v2/device/connect
+    }
+    @enrollment {
+        method POST
+        path /v3/enrollment/challenge /v3/enrollment/complete
+    }
+    @backend path /v4/*
+    handle @device {
+        reverse_proxy gateway-01:8080 gateway-02:8080 {
+            lb_policy random_choose 2
+        }
+    }
+    handle @enrollment {
+        request_body {
+            max_size 16KB
+        }
+        reverse_proxy gateway-01:8080 gateway-02:8080
+    }
+    # Scoped Bearer authorization remains enforced in the application.
+    # Northbound is reachable only through this host-loopback listener.
+    handle @backend {
+        reverse_proxy gateway-01:8080 gateway-02:8080
+    }
+    handle {
+        respond 404
+    }
+}

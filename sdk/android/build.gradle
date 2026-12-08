@@ -1,0 +1,19 @@
+// SPDX-License-Identifier: Apache-2.0
+
+plugins { id 'com.android.library'; id 'maven-publish' }
+android {
+    namespace 'org.systempush.sdk'; compileSdk 35
+    defaultConfig { minSdk 28; consumerProguardFiles 'consumer-rules.pro' }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    testOptions { unitTests.includeAndroidResources=true }
+    publishing { singleVariant('release') { withSourcesJar() } }
+}
+dependencies { testImplementation 'junit:junit:4.13.2'; testImplementation 'org.robolectric:robolectric:4.16.1' }
+afterEvaluate { publishing { publications { release(MavenPublication) { from components.release; artifactId='sdk-android' } }; repositories { maven { url=uri("${rootProject.buildDir}/repository") } } } }
+
+// Licensing metadata only; no publication destination change.
+plugins.withId('maven-publish') {
+    publishing.publications.withType(MavenPublication).configureEach {
+        pom { licenses { license { name = 'Apache License, Version 2.0'; url = 'https://www.apache.org/licenses/LICENSE-2.0.txt'; distribution = 'repo' } } }
+    }
+}

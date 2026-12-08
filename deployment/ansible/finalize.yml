@@ -1,0 +1,79 @@
+- name: Finalize only the identity-pinned existing partial release
+  hosts: recovery
+  gather_facts: false
+  vars:
+    control: "/opt/system-push-recovery-control/{{ correction_revision }}"
+  tasks:
+    - ansible.builtin.import_tasks: operator-checks.yml
+    - name: Validate correction revision
+      ansible.builtin.assert:
+        that:
+          - correction_revision is match('^[0-9a-f]{40}$')
+          - correction_bundle is match('^/')
+    - name: Read target identity before writing the control bundle
+      ansible.builtin.command:
+        argv: [python3, -c, "import socket,pathlib,json; print(json.dumps({'hostname':socket.gethostname(),'machine':pathlib.Path('/etc/machine-id').read_text().strip()}))"]
+      register: target_identity
+      changed_when: false
+    - name: Require exact target
+      ansible.builtin.assert:
+        that:
+          - (target_identity.stdout | from_json).hostname == expected_hostname
+          - (target_identity.stdout | from_json).machine == expected_machine_id
+    - name: Create private immutable correction directory
+      become: true
+      ansible.builtin.file:
+        path: "{{ control }}"
+        state: directory
+        owner: root
+        group: root
+        mode: '0700'
+    - name: Copy versioned control files without replacing existing payloads
+      become: true
+      ansible.builtin.copy:
+        src: "{{ correction_bundle }}/{{ item }}"
+        dest: "{{ control }}/{{ item }}"
+        owner: root
+        group: root
+        mode: '0600'
+        force: false
+      loop: [recovery_guard.py, schema-check.sql, finalize-existing.py, contract.json]
+    - name: Verify copied control bytes before executing any of them
+      become: true
+      ansible.builtin.stat:
+        path: "{{ control }}/{{ item }}"
+        checksum_algorithm: sha256
+      loop: [recovery_guard.py, schema-check.sql, finalize-existing.py, contract.json]
+      register: copied_control
+      changed_when: false
+    - name: Require trusted control bytes and ownership
+      ansible.builtin.assert:
+        that:
+          - item.stat.isreg
+          - not item.stat.islnk
+          - item.stat.uid == 0
+          - item.stat.mode == '0600'
+          - item.stat.checksum == (lookup('ansible.builtin.file', correction_bundle + '/' + item.item, rstrip=False) | hash('sha256'))
+      loop: "{{ copied_control.results }}"
+    - name: Read-only finalization readiness gate
+      become: true
+      ansible.builtin.command:
+        argv: [python3, -B, "{{ control }}/finalize-existing.py", check]
+      changed_when: false
+    - name: Publish markers only after all gates pass
+      become: true
+      ansible.builtin.command:
+        argv: [python3, -B, "{{ control }}/finalize-existing.py", finalize]
+      register: published_markers
+      changed_when: >-
+        (published_markers.stdout | regex_search('"changed_markers": [1-9][0-9]*')) is not none
+    - name: Verify finalized deployment
+      become: true
+      ansible.builtin.command:
+        argv: [python3, -B, "{{ control }}/finalize-existing.py", verify]
+      changed_when: false
+    - name: Verify same-release deployment is an identity-preserving no-op
+      become: true
+      ansible.builtin.command:
+        argv: [python3, -B, "{{ control }}/finalize-existing.py", repeat]
+      changed_when: false

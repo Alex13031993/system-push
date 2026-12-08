@@ -1,0 +1,15 @@
+// SPDX-License-Identifier: Apache-2.0
+
+plugins { id 'groovy'; id 'java-gradle-plugin'; id 'maven-publish' }
+group='org.systempush'; version='0.1.0'
+repositories { mavenCentral() }
+gradlePlugin { plugins { systemPush { id='org.systempush'; implementationClass='org.systempush.gradle.SystemPushPlugin' } } }
+dependencies { implementation gradleApi(); implementation localGroovy(); testImplementation gradleTestKit(); testImplementation 'junit:junit:4.13.2' }
+publishing { repositories { maven { url=uri("${rootProject.buildDir}/repository") } } }
+
+// Licensing metadata only; no publication destination change.
+plugins.withId('maven-publish') {
+    publishing.publications.withType(MavenPublication).configureEach {
+        pom { licenses { license { name = 'Apache License, Version 2.0'; url = 'https://www.apache.org/licenses/LICENSE-2.0.txt'; distribution = 'repo' } } }
+    }
+}

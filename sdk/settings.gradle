@@ -1,0 +1,6 @@
+// SPDX-License-Identifier: Apache-2.0
+
+pluginManagement { includeBuild("gradle-plugin"); repositories { google(); mavenCentral(); gradlePluginPortal() } }
+dependencyResolutionManagement { repositories { google(); mavenCentral() } }
+rootProject.name='system-push-sdk'
+include ':android', ':integration-app'

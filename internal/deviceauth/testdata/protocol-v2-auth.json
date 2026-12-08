@@ -1,0 +1,51 @@
+{
+  "authenticate_json": "{\"authenticate\":{\"device_id\":\"dev_public_test_20261208_p256\",\"last_acked_sequence\":0,\"nonce\":\"soEvyFZVAp/HKMOZ1UwikPRwE8ixbHbbTKrK95XSo2M=\",\"signature\":\"MEUCIQDND94hY1kx4Xk2oYftIHQ7BHEnFWXAdsmS7e+/8nRkKQIgRlJuEh7MgJR6nNgvVq7o1tnLpN6Vl6rN+b5O+KHaFYk=\"}}",
+  "canonicalization": "Verify ASN.1 ECDSA over SHA-256 of the decoded nonce bytes; JSON serialization is not signed.",
+  "cases": [
+    {
+      "expected": "PASS",
+      "name": "valid"
+    },
+    {
+      "expected": "FAIL_CHALLENGE",
+      "name": "wrong_device_id"
+    },
+    {
+      "expected": "FAIL_SIGNATURE",
+      "name": "wrong_public_key_signature"
+    },
+    {
+      "expected": "FAIL_CHALLENGE",
+      "name": "modified_challenge"
+    },
+    {
+      "expected": "FAIL_SIGNATURE",
+      "name": "malformed_signature"
+    },
+    {
+      "expected": "FIRST_PASS_SECOND_FAIL_CHALLENGE",
+      "name": "replay"
+    }
+  ],
+  "challenge_base64": "soEvyFZVAp/HKMOZ1UwikPRwE8ixbHbbTKrK95XSo2M=",
+  "challenge_encoding": "base64(32 random bytes)",
+  "description": "TEST ONLY — PUBLIC TEST MATERIAL — NEVER USE IN PRODUCTION",
+  "device_id": "dev_public_test_20261208_p256",
+  "hello_json": "{\"hello\":{\"device_id\":\"dev_public_test_20261208_p256\",\"protocol_version\":2}}",
+  "private_key_encoding": "base64(PKCS8 DER); intentionally public test key",
+  "private_key_pkcs8_base64": "MIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgUnmbOoPo8O0KkQXy0npKnxHMi2cBhVL8eKvErVS/F8WhRANCAASxmLhdiiRuTrFfweP2/ZRV3As7SEJ0prHdbMlJpXK8HWV36pibA/0G+riJ+9XavroaBqfnOkOLgg+EyqQVOxfm",
+  "protocol_version": 2,
+  "provenance": {
+    "generated_for_release": "2026-12-08",
+    "generator": "tools/verification/testvector/main.go",
+    "libraries": "Go standard library crypto/ecdsa, elliptic.P256, crypto/rand, crypto/sha256, crypto/x509",
+    "operational_registration": "NONE: generation writes one local JSON file only; no network, repository or registration API calls",
+    "purpose": "New synthetic public conformance test, not derived from historical key material"
+  },
+  "public_key_base64": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEsZi4XYokbk6xX8Hj9v2UVdwLO0hCdKax3WzJSaVyvB1ld+qYmwP9Bvq4ifvV2r66Ggan5zpDi4IPhMqkFTsX5g==",
+  "public_key_encoding": "base64(SPKI DER)",
+  "signature_algorithm": "ECDSA P-256 with SHA-256",
+  "signature_base64": "MEUCIQDND94hY1kx4Xk2oYftIHQ7BHEnFWXAdsmS7e+/8nRkKQIgRlJuEh7MgJR6nNgvVq7o1tnLpN6Vl6rN+b5O+KHaFYk=",
+  "signature_encoding": "base64(ASN.1 DER ECDSA signature)",
+  "wrong_key_signature_base64": "MEUCIQCNX76IwPaUIutCNNy/Ne2UssRgxaJZ2BL6sAHL6SkXYAIgWyOhHqQpbucJHOXVMVDsMuShvzVWUsdOhOwX+FxUZrQ="
+}

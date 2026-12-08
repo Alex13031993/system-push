@@ -1,0 +1,13 @@
+// SPDX-License-Identifier: Apache-2.0
+
+package { default_applicable_licenses: ["frameworks_base_license"] }
+// Test-only packaging of actual IPC sources for standalone ART fuzz execution.
+// Production framework AIDL sources and permissions are unchanged.
+java_library {
+    name: "system_push_fuzz_interfaces",
+    srcs: ["IPushManager.aidl", "IPushListener.aidl", "IPushProvisioningManager.aidl"],
+    aidl: { include_dirs: ["frameworks/base/core/java"] },
+    libs: ["framework"],
+    installable: false,
+    visibility: ["//frameworks/base/core/tests/fuzzers/system_push"],
+}

@@ -1,0 +1,9 @@
+all:
+  children:
+    recovery:
+      hosts:
+        system-push:
+          ansible_host: host.example
+          ansible_user: REQUIRED_OPERATOR
+          ansible_connection: ssh
+          ansible_ssh_common_args: '-o StrictHostKeyChecking=yes -o BatchMode=yes'

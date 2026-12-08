@@ -1,0 +1,35 @@
+// SPDX-License-Identifier: Apache-2.0
+
+plugins { id 'java' }
+repositories { google(); mavenCentral() }
+java { sourceCompatibility=JavaVersion.VERSION_17; targetCompatibility=JavaVersion.VERSION_17 }
+sourceSets {
+ test.java {
+  srcDir "../tests"
+  exclude "stubs/**", "**/PushManagerServiceTest.java", "**/PushTransportCoreTest.java", "**/SystemPushTransportTest.java", "**/InboxCoordinatorTest.java", "**/PushApplicationDispatcherTest.java"
+ }
+ main.java {
+  srcDirs=['../frameworks/base/services/core/java']
+  include 'com/android/server/push/SQLiteSystemInbox.java','com/android/server/push/InboxMessage.java','com/android/server/push/SystemInbox.java','com/android/server/push/ApplicationBindingStore.java','com/android/server/push/CallerIdentity.java','com/android/server/push/PushManagerCore.java','com/android/server/push/PushDeviceIdentity.java','com/android/server/push/PushDeviceIdentityController.java','com/android/server/push/PushProvisioningState.java','com/android/server/push/PushProvisioningStore.java','com/android/server/push/ProductEnrollmentController.java','com/android/server/push/AndroidKeyStorePushDeviceIdentity.java'
+ }
+}
+dependencies {
+ compileOnly 'org.robolectric:android-all:15-robolectric-13954326'
+ testImplementation 'org.robolectric:android-all:15-robolectric-13954326'
+ testImplementation 'junit:junit:4.13.2'
+ testImplementation 'org.robolectric:robolectric:4.16.1'
+}
+test { maxHeapSize='2g'; testLogging { events 'passed','failed','skipped' } }
+// Java host tests need the classes contained in AndroidX test AAR dependencies.
+def aarClasses=layout.buildDirectory.dir('test-aar-classes')
+def extractTestAars=tasks.register('extractTestAars') {
+ inputs.files(configurations.testRuntimeClasspath);outputs.dir(aarClasses)
+ doLast {
+  configurations.testRuntimeClasspath.files.findAll{it.name.endsWith('.aar')}.each { archive ->
+   File target=new File(aarClasses.get().asFile,archive.name.replace('.aar','.jar'))
+   if(target.exists()&&!target.setWritable(true,true))throw new GradleException('Cannot update owned test dependency')
+   copy { from zipTree(archive);include 'classes.jar';into aarClasses;rename {archive.name.replace('.aar','.jar')};fileMode=0644 }
+  }
+ }
+}
+tasks.named('test') {dependsOn extractTestAars;classpath+=files(provider{fileTree(aarClasses).files})}

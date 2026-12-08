@@ -1,0 +1,27 @@
+- name: Check containers dependencies schema exposure and preserved services
+  become: true
+  ansible.builtin.script:
+    cmd: >-
+      recovery_guard.py verify {{ release_sha | quote }} {{ app_image | quote }}
+      {{ postgres_image | quote }} {{ nats_image | quote }} {{ caddy_image | quote }}
+  changed_when: false
+- name: Reinspect preserved services and containers
+  become: true
+  ansible.builtin.script:
+    cmd: >-
+      recovery_guard.py preflight {{ expected_hostname | quote }} {{ expected_machine_id | quote }}
+      {{ release_sha | quote }} 0 0
+      {{ (preserved_containers | to_json) | quote }} {{ (preserved_services | to_json) | quote }} {{ recovery_subnet | quote }}
+  register: preservation_after
+  changed_when: false
+- name: Require unchanged existing service identity
+  ansible.builtin.assert:
+    that:
+      - (preservation_after.stdout | from_json).preserved == preservation_before.preserved
+- name: Exercise synthetic HTTP flow or read back existing persistence fixture
+  become: true
+  ansible.builtin.script:
+    cmd: recovery_guard.py synthetic
+  when: run_synthetic_flow | default(false) | bool
+  register: synthetic_result
+  changed_when: "'CREATED' in synthetic_result.stdout"

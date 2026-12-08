@@ -1,0 +1,14 @@
+diff --git a/Android.bp b/Android.bp
+index 82a72cabe15c1893ddf6cc0185717f005c3317bc..8586921c19f51850d54e1f909979d4cb927c503a 100644
+--- a/Android.bp
++++ b/Android.bp
+@@ -14,6 +14,9 @@
+ 
+ android_app {
+     name: "FaceUnlock",
++    // This application depends on proprietary ARM64-only native libraries.
++    enabled: false,
++    arch: { arm64: { enabled: true } },
+     srcs: ["src/**/*.java", "src/**/*.kt"],
+     static_libs: [
+         "androidx.core_core",

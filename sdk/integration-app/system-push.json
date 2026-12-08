@@ -1,0 +1,25 @@
+{
+  "config_version": 1,
+  "project": {
+    "project_id": "prj_integration"
+  },
+  "application": {
+    "application_id": "app_integration",
+    "package_name": "org.systempush.integration",
+    "signing_cert_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "service": {
+    "provider_id": "native-default",
+    "api_version": 2
+  },
+  "enrollment": {
+    "endpoint": "https://app-backend.example/grant"
+  },
+  "transport_policy": {
+    "allowed": [
+      "native"
+    ],
+    "preferred": "native",
+    "allow_google_fallback": false
+  }
+}

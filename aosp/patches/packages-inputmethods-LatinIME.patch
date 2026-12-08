@@ -1,0 +1,20 @@
+diff --git a/java/Android.bp b/java/Android.bp
+index 9e1696608fb5328a07aed18f858224f353257350..f5b3f2d58158be9060cb2b748abd2680db4f504e 100644
+--- a/java/Android.bp
++++ b/java/Android.bp
+@@ -68,9 +68,12 @@ android_app {
+         baseline_filename: "lint-baseline.xml",
+     },
+ 
+-    required: [
+-        "libjni_latinimegoogle",
+-    ],
++    // Optional gesture prebuilt is supplied only for ARM architectures.
++    // Other targets retain the source-built libjni_latinime fallback.
++    arch: {
++        arm: { required: ["libjni_latinimegoogle"] },
++        arm64: { required: ["libjni_latinimegoogle"] },
++    },
+ }
+ 
+ cc_prebuilt_library_shared {

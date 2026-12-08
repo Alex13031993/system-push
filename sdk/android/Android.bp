@@ -1,0 +1,9 @@
+// SPDX-License-Identifier: Apache-2.0
+
+android_library {
+    name: "SystemPushSdk",
+    srcs: ["src/main/java/**/*.java"],
+    manifest: "AndroidManifest.xml",
+    sdk_version: "current",
+    min_sdk_version: "28",
+}

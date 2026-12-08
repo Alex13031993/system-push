@@ -1,0 +1,54 @@
+diff --git a/build/soong/service_fuzzer_bindings.go b/build/soong/service_fuzzer_bindings.go
+index 39f414c10fcbaa86c9184fddf342a9b5661c1d9f..0faac8b1821c8f1c775931574c6425d985fba3be 100644
+--- a/build/soong/service_fuzzer_bindings.go
++++ b/build/soong/service_fuzzer_bindings.go
+@@ -163,6 +163,8 @@ var (
+ 		"android.system.suspend.ISystemSuspend/default":                           EXCEPTION_NO_FUZZER,
+ 		"accessibility":       EXCEPTION_NO_FUZZER,
+ 		"account":             EXCEPTION_NO_FUZZER,
++		"push_provisioning":   []string{"system_push_service_fuzzer"},
++		"system_push":         []string{"system_push_service_fuzzer"},
+ 		"activity":            EXCEPTION_NO_FUZZER,
+ 		"activity_task":       EXCEPTION_NO_FUZZER,
+ 		"adb":                 EXCEPTION_NO_FUZZER,
+@@ -404,6 +406,7 @@ var (
+ 		"profcollectd":                           EXCEPTION_NO_FUZZER,
+ 		"profiling_service":                      EXCEPTION_NO_FUZZER,
+ 		"protolog_configuration":                 EXCEPTION_NO_FUZZER,
++		"push":                                   EXCEPTION_NO_FUZZER,
+ 		"radio.phonesubinfo":                     EXCEPTION_NO_FUZZER,
+ 		"radio.phone":                            EXCEPTION_NO_FUZZER,
+ 		"radio.sms":                              EXCEPTION_NO_FUZZER,
+diff --git a/private/service.te b/private/service.te
+index 7e893009c4a19e54f82c9cdf0a5924c66840f4aa..6edee48a32c5611bed9973c8b56205dd127666d6 100644
+--- a/private/service.te
++++ b/private/service.te
+@@ -21,6 +21,7 @@ type mmd_service,                    service_manager_type;
+ type on_device_intelligence_service, app_api_service, system_server_service, service_manager_type, isolated_compute_allowed_service;
+ type profcollectd_service,           service_manager_type;
+ type protolog_configuration_service, app_api_service, system_api_service, system_server_service, service_manager_type;
++type push_service,                   system_api_service, system_server_service, service_manager_type;
+ type resolver_service,               system_server_service, service_manager_type;
+ type rkpd_registrar_service,         service_manager_type;
+ type rkpd_refresh_service,           service_manager_type;
+@@ -71,3 +72,6 @@ type wifi_mainline_supplicant_service, service_manager_type;
+ # It does not make sense to register or lookup something which is not a service.
+ # Trigger a compile error if this occurs.
+ neverallow domain ~{ service_manager_type vndservice_manager_type }:service_manager { add find };
++
++# System-only System Push service; not a frozen vendor policy API.
++type system_push_service, app_api_service, system_server_service, service_manager_type;
+diff --git a/private/service_contexts b/private/service_contexts
+index 1478e93ad7b3b2275e4be419ae4b06c076fbcdc1..744a2da94aafa1281478d01b57f8b208645c26f5 100644
+--- a/private/service_contexts
++++ b/private/service_contexts
+@@ -393,6 +393,9 @@ powerstats                                u:object_r:powerstats_service:s0
+ power                                     u:object_r:power_service:s0
+ profiling_service                         u:object_r:profiling_service:s0
+ protolog_configuration                    u:object_r:protolog_configuration_service:s0
++push                                      u:object_r:push_service:s0
++system_push                               u:object_r:system_push_service:s0
++push_provisioning                         u:object_r:push_service:s0
+ print                                     u:object_r:print_service:s0
+ processinfo                               u:object_r:processinfo_service:s0
+ procstats                                 u:object_r:procstats_service:s0

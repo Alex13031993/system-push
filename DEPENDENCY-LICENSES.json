@@ -1,0 +1,848 @@
+{
+  "scope": "24 Go module-graph dependencies +36 observed Android-test Maven coordinates; external artifacts not bundled. POM declarations may inherit parent metadata and are not independent license clearance.",
+  "go_download_exit": 0,
+  "components": [
+    {
+      "ecosystem": "Go",
+      "name": "github.com/coder/websocket",
+      "version": "v1.8.15",
+      "download_error": false,
+      "notice_files": [
+        "licenses/go/github.com/coder/websocket/v1.8.15/LICENSE.txt"
+      ]
+    },
+    {
+      "ecosystem": "Go",
+      "name": "github.com/davecgh/go-spew",
+      "version": "v1.1.1",
+      "download_error": false,
+      "notice_files": [
+        "licenses/go/github.com/davecgh/go-spew/v1.1.1/LICENSE"
+      ]
+    },
+    {
+      "ecosystem": "Go",
+      "name": "github.com/jackc/pgpassfile",
+      "version": "v1.0.0",
+      "download_error": false,
+      "notice_files": [
+        "licenses/go/github.com/jackc/pgpassfile/v1.0.0/LICENSE"
+      ]
+    },
+    {
+      "ecosystem": "Go",
+      "name": "github.com/jackc/pgservicefile",
+      "version": "v0.0.0-20240606120523-5a60cdf6a761",
+      "download_error": false,
+      "notice_files": [
+        "licenses/go/github.com/jackc/pgservicefile/v0.0.0-20240606120523-5a60cdf6a761/LICENSE"
+      ]
+    },
+    {
+      "ecosystem": "Go",
+      "name": "github.com/jackc/pgx/v5",
+      "version": "v5.10.0",
+      "download_error": false,
+      "notice_files": [
+        "licenses/go/github.com/jackc/pgx/v5/v5.10.0/LICENSE"
+      ]
+    },
+    {
+      "ecosystem": "Go",
+      "name": "github.com/jackc/puddle/v2",
+      "version": "v2.2.2",
+      "download_error": false,
+      "notice_files": [
+        "licenses/go/github.com/jackc/puddle/v2/v2.2.2/LICENSE"
+      ]
+    },
+    {
+      "ecosystem": "Go",
+      "name": "github.com/klauspost/compress",
+      "version": "v1.18.5",
+      "download_error": false,
+      "notice_files": [
+        "licenses/go/github.com/klauspost/compress/v1.18.5/LICENSE"
+      ]
+    },
+    {
+      "ecosystem": "Go",
+      "name": "github.com/kr/pretty",
+      "version": "v0.3.0",
+      "download_error": false,
+      "notice_files": [
+        "licenses/go/github.com/kr/pretty/v0.3.0/License"
+      ]
+    },
+    {
+      "ecosystem": "Go",
+      "name": "github.com/nats-io/nats.go",
+      "version": "v1.53.1",
+      "download_error": false,
+      "notice_files": [
+        "licenses/go/github.com/nats-io/nats.go/v1.53.1/LICENSE"
+      ]
+    },
+    {
+      "ecosystem": "Go",
+      "name": "github.com/nats-io/nkeys",
+      "version": "v0.4.15",
+      "download_error": false,
+      "notice_files": [
+        "licenses/go/github.com/nats-io/nkeys/v0.4.15/LICENSE"
+      ]
+    },
+    {
+      "ecosystem": "Go",
+      "name": "github.com/nats-io/nuid",
+      "version": "v1.0.1",
+      "download_error": false,
+      "notice_files": [
+        "licenses/go/github.com/nats-io/nuid/v1.0.1/LICENSE"
+      ]
+    },
+    {
+      "ecosystem": "Go",
+      "name": "github.com/pmezard/go-difflib",
+      "version": "v1.0.0",
+      "download_error": false,
+      "notice_files": [
+        "licenses/go/github.com/pmezard/go-difflib/v1.0.0/LICENSE"
+      ]
+    },
+    {
+      "ecosystem": "Go",
+      "name": "github.com/stretchr/objx",
+      "version": "v0.1.0",
+      "download_error": false,
+      "notice_files": [
+        "licenses/go/github.com/stretchr/objx/v0.1.0/LICENSE"
+      ]
+    },
+    {
+      "ecosystem": "Go",
+      "name": "github.com/stretchr/testify",
+      "version": "v1.11.1",
+      "download_error": false,
+      "notice_files": [
+        "licenses/go/github.com/stretchr/testify/v1.11.1/LICENSE"
+      ]
+    },
+    {
+      "ecosystem": "Go",
+      "name": "golang.org/x/crypto",
+      "version": "v0.49.0",
+      "download_error": false,
+      "notice_files": [
+        "licenses/go/golang.org/x/crypto/v0.49.0/PATENTS",
+        "licenses/go/golang.org/x/crypto/v0.49.0/LICENSE"
+      ]
+    },
+    {
+      "ecosystem": "Go",
+      "name": "golang.org/x/mod",
+      "version": "v0.33.0",
+      "download_error": false,
+      "notice_files": [
+        "licenses/go/golang.org/x/mod/v0.33.0/PATENTS",
+        "licenses/go/golang.org/x/mod/v0.33.0/LICENSE"
+      ]
+    },
+    {
+      "ecosystem": "Go",
+      "name": "golang.org/x/net",
+      "version": "v0.51.0",
+      "download_error": false,
+      "notice_files": [
+        "licenses/go/golang.org/x/net/v0.51.0/PATENTS",
+        "licenses/go/golang.org/x/net/v0.51.0/LICENSE"
+      ]
+    },
+    {
+      "ecosystem": "Go",
+      "name": "golang.org/x/sync",
+      "version": "v0.20.0",
+      "download_error": false,
+      "notice_files": [
+        "licenses/go/golang.org/x/sync/v0.20.0/PATENTS",
+        "licenses/go/golang.org/x/sync/v0.20.0/LICENSE"
+      ]
+    },
+    {
+      "ecosystem": "Go",
+      "name": "golang.org/x/sys",
+      "version": "v0.42.0",
+      "download_error": false,
+      "notice_files": [
+        "licenses/go/golang.org/x/sys/v0.42.0/PATENTS",
+        "licenses/go/golang.org/x/sys/v0.42.0/LICENSE"
+      ]
+    },
+    {
+      "ecosystem": "Go",
+      "name": "golang.org/x/term",
+      "version": "v0.41.0",
+      "download_error": false,
+      "notice_files": [
+        "licenses/go/golang.org/x/term/v0.41.0/PATENTS",
+        "licenses/go/golang.org/x/term/v0.41.0/LICENSE"
+      ]
+    },
+    {
+      "ecosystem": "Go",
+      "name": "golang.org/x/text",
+      "version": "v0.35.0",
+      "download_error": false,
+      "notice_files": [
+        "licenses/go/golang.org/x/text/v0.35.0/PATENTS",
+        "licenses/go/golang.org/x/text/v0.35.0/LICENSE"
+      ]
+    },
+    {
+      "ecosystem": "Go",
+      "name": "golang.org/x/tools",
+      "version": "v0.42.0",
+      "download_error": false,
+      "notice_files": [
+        "licenses/go/golang.org/x/tools/v0.42.0/PATENTS",
+        "licenses/go/golang.org/x/tools/v0.42.0/LICENSE"
+      ]
+    },
+    {
+      "ecosystem": "Go",
+      "name": "gopkg.in/check.v1",
+      "version": "v1.0.0-20201130134442-10cb98267c6c",
+      "download_error": false,
+      "notice_files": [
+        "licenses/go/gopkg.in/check.v1/v1.0.0-20201130134442-10cb98267c6c/LICENSE"
+      ]
+    },
+    {
+      "ecosystem": "Go",
+      "name": "gopkg.in/yaml.v3",
+      "version": "v3.0.1",
+      "download_error": false,
+      "notice_files": [
+        "licenses/go/gopkg.in/yaml.v3/v3.0.1/NOTICE",
+        "licenses/go/gopkg.in/yaml.v3/v3.0.1/LICENSE"
+      ]
+    },
+    {
+      "ecosystem": "Maven",
+      "group": "androidx.test",
+      "name": "monitor",
+      "version": "1.8.0",
+      "publisher_pom_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "notice_files": [],
+      "pom_sources": [
+        "https://dl.google.com/dl/android/maven2/androidx/test/monitor/1.8.0/monitor-1.8.0.pom"
+      ]
+    },
+    {
+      "ecosystem": "Maven",
+      "group": "androidx.test.espresso",
+      "name": "espresso-idling-resource",
+      "version": "3.7.0",
+      "publisher_pom_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "notice_files": [],
+      "pom_sources": [
+        "https://dl.google.com/dl/android/maven2/androidx/test/espresso/espresso-idling-resource/3.7.0/espresso-idling-resource-3.7.0.pom"
+      ]
+    },
+    {
+      "ecosystem": "Maven",
+      "group": "com.almworks.sqlite4java",
+      "name": "sqlite4java",
+      "version": "1.0.392",
+      "publisher_pom_licenses": [],
+      "notice_files": [],
+      "pom_sources": [
+        "https://repo.maven.apache.org/maven2/com/almworks/sqlite4java/sqlite4java/1.0.392/sqlite4java-1.0.392.pom"
+      ]
+    },
+    {
+      "ecosystem": "Maven",
+      "group": "com.google.auto.value",
+      "name": "auto-value-annotations",
+      "version": "1.11.0",
+      "publisher_pom_licenses": [
+        {
+          "name": "Apache 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": ""
+        }
+      ],
+      "notice_files": [],
+      "pom_sources": [
+        "https://repo.maven.apache.org/maven2/com/google/auto/value/auto-value-annotations/1.11.0/auto-value-annotations-1.11.0.pom",
+        "https://repo.maven.apache.org/maven2/com/google/auto/value/auto-value-parent/1.11.0/auto-value-parent-1.11.0.pom"
+      ]
+    },
+    {
+      "ecosystem": "Maven",
+      "group": "com.google.errorprone",
+      "name": "error_prone_annotation",
+      "version": "2.41.0",
+      "publisher_pom_licenses": [
+        {
+          "name": "Apache 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": ""
+        }
+      ],
+      "notice_files": [],
+      "pom_sources": [
+        "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotation/2.41.0/error_prone_annotation-2.41.0.pom"
+      ]
+    },
+    {
+      "ecosystem": "Maven",
+      "group": "com.google.errorprone",
+      "name": "error_prone_annotations",
+      "version": "2.36.0",
+      "publisher_pom_licenses": [
+        {
+          "name": "Apache 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": ""
+        }
+      ],
+      "notice_files": [],
+      "pom_sources": [
+        "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.36.0/error_prone_annotations-2.36.0.pom"
+      ]
+    },
+    {
+      "ecosystem": "Maven",
+      "group": "com.google.guava",
+      "name": "failureaccess",
+      "version": "1.0.3",
+      "publisher_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "notice_files": [
+        "licenses/maven/com.google.guava/failureaccess/1.0.3/failureaccess-1.0.3-LICENSE",
+        "licenses/maven/com.google.guava/failureaccess/1.0.3/failureaccess-1.0.3-sources-LICENSE"
+      ],
+      "pom_sources": [
+        "https://repo.maven.apache.org/maven2/com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.pom",
+        "https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/33.4.0-android/guava-parent-33.4.0-android.pom"
+      ]
+    },
+    {
+      "ecosystem": "Maven",
+      "group": "com.google.guava",
+      "name": "guava",
+      "version": "33.4.8-jre",
+      "publisher_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "notice_files": [
+        "licenses/maven/com.google.guava/guava/33.4.8-jre/guava-33.4.8-jre-LICENSE",
+        "licenses/maven/com.google.guava/guava/33.4.8-jre/guava-33.4.8-jre-sources-LICENSE"
+      ],
+      "pom_sources": [
+        "https://repo.maven.apache.org/maven2/com/google/guava/guava/33.4.8-jre/guava-33.4.8-jre.pom",
+        "https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/33.4.8-jre/guava-parent-33.4.8-jre.pom"
+      ]
+    },
+    {
+      "ecosystem": "Maven",
+      "group": "com.google.guava",
+      "name": "listenablefuture",
+      "version": "9999.0-empty-to-avoid-conflict-with-guava",
+      "publisher_pom_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "notice_files": [],
+      "pom_sources": [
+        "https://repo.maven.apache.org/maven2/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.pom",
+        "https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/26.0-android/guava-parent-26.0-android.pom"
+      ]
+    },
+    {
+      "ecosystem": "Maven",
+      "group": "com.google.j2objc",
+      "name": "j2objc-annotations",
+      "version": "3.0.0",
+      "publisher_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "notice_files": [],
+      "pom_sources": [
+        "https://repo.maven.apache.org/maven2/com/google/j2objc/j2objc-annotations/3.0.0/j2objc-annotations-3.0.0.pom"
+      ]
+    },
+    {
+      "ecosystem": "Maven",
+      "group": "com.google.testparameterinjector",
+      "name": "test-parameter-injector",
+      "version": "1.18",
+      "publisher_pom_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "notice_files": [],
+      "pom_sources": [
+        "https://repo.maven.apache.org/maven2/com/google/testparameterinjector/test-parameter-injector/1.18/test-parameter-injector-1.18.pom",
+        "https://repo.maven.apache.org/maven2/com/google/testparameterinjector/test-parameter-injector-parent/1.18/test-parameter-injector-parent-1.18.pom"
+      ]
+    },
+    {
+      "ecosystem": "Maven",
+      "group": "com.ibm.icu",
+      "name": "icu4j",
+      "version": "77.1",
+      "publisher_pom_licenses": [
+        {
+          "name": "Unicode-3.0",
+          "url": "https://raw.githubusercontent.com/unicode-org/icu/maint/maint-77/LICENSE",
+          "distribution": "repo"
+        }
+      ],
+      "notice_files": [],
+      "pom_sources": [
+        "https://repo.maven.apache.org/maven2/com/ibm/icu/icu4j/77.1/icu4j-77.1.pom"
+      ]
+    },
+    {
+      "ecosystem": "Maven",
+      "group": "javax.annotation",
+      "name": "javax.annotation-api",
+      "version": "1.3.2",
+      "publisher_pom_licenses": [
+        {
+          "name": "CDDL + GPLv2 with classpath exception",
+          "url": "https://github.com/javaee/javax.annotation/blob/master/LICENSE",
+          "distribution": "repo"
+        }
+      ],
+      "notice_files": [
+        "licenses/maven/javax.annotation/javax.annotation-api/1.3.2/javax.annotation-api-1.3.2-LICENSE.txt",
+        "licenses/maven/javax.annotation/javax.annotation-api/1.3.2/javax.annotation-api-1.3.2-sources-LICENSE.txt"
+      ],
+      "pom_sources": [
+        "https://repo.maven.apache.org/maven2/javax/annotation/javax.annotation-api/1.3.2/javax.annotation-api-1.3.2.pom"
+      ]
+    },
+    {
+      "ecosystem": "Maven",
+      "group": "javax.inject",
+      "name": "javax.inject",
+      "version": "1",
+      "publisher_pom_licenses": [],
+      "notice_files": [],
+      "pom_sources": [
+        "https://repo.maven.apache.org/maven2/javax/inject/javax.inject/1/javax.inject-1.pom"
+      ]
+    },
+    {
+      "ecosystem": "Maven",
+      "group": "junit",
+      "name": "junit",
+      "version": "4.13.2",
+      "publisher_pom_licenses": [
+        {
+          "name": "Eclipse Public License 1.0",
+          "url": "http://www.eclipse.org/legal/epl-v10.html",
+          "distribution": "repo"
+        }
+      ],
+      "notice_files": [
+        "licenses/maven/junit/junit/4.13.2/junit-4.13.2-LICENSE-junit.txt",
+        "licenses/maven/junit/junit/4.13.2/junit-4.13.2-sources-LICENSE-junit.txt"
+      ],
+      "pom_sources": [
+        "https://repo.maven.apache.org/maven2/junit/junit/4.13.2/junit-4.13.2.pom"
+      ]
+    },
+    {
+      "ecosystem": "Maven",
+      "group": "org.bouncycastle",
+      "name": "bcprov-jdk18on",
+      "version": "1.81",
+      "publisher_pom_licenses": [],
+      "notice_files": [
+        "licenses/maven/org.bouncycastle/bcprov-jdk18on/1.81/bcprov-jdk18on-1.81-sources-NoticeReference.java",
+        "licenses/maven/org.bouncycastle/bcprov-jdk18on/1.81/bcprov-jdk18on-1.81-sources-LICENSE.java"
+      ],
+      "pom_sources": [
+        "https://repo.maven.apache.org/maven2/org/bouncycastle/bcprov-jdk18on/1.81/bcprov-jdk18on-1.81.pom"
+      ]
+    },
+    {
+      "ecosystem": "Maven",
+      "group": "org.conscrypt",
+      "name": "conscrypt-openjdk-uber",
+      "version": "2.5.2",
+      "publisher_pom_licenses": [
+        {
+          "name": "Apache 2",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0",
+          "distribution": ""
+        }
+      ],
+      "notice_files": [],
+      "pom_sources": [
+        "https://repo.maven.apache.org/maven2/org/conscrypt/conscrypt-openjdk-uber/2.5.2/conscrypt-openjdk-uber-2.5.2.pom"
+      ]
+    },
+    {
+      "ecosystem": "Maven",
+      "group": "org.hamcrest",
+      "name": "hamcrest-core",
+      "version": "1.3",
+      "publisher_pom_licenses": [
+        {
+          "name": "New BSD License",
+          "url": "http://www.opensource.org/licenses/bsd-license.php",
+          "distribution": "repo"
+        }
+      ],
+      "notice_files": [
+        "licenses/maven/org.hamcrest/hamcrest-core/1.3/hamcrest-core-1.3-LICENSE.txt"
+      ],
+      "pom_sources": [
+        "https://repo.maven.apache.org/maven2/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.pom",
+        "https://repo.maven.apache.org/maven2/org/hamcrest/hamcrest-parent/1.3/hamcrest-parent-1.3.pom"
+      ]
+    },
+    {
+      "ecosystem": "Maven",
+      "group": "org.jspecify",
+      "name": "jspecify",
+      "version": "1.0.0",
+      "publisher_pom_licenses": [
+        {
+          "name": "The Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": ""
+        }
+      ],
+      "notice_files": [],
+      "pom_sources": [
+        "https://repo.maven.apache.org/maven2/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.pom"
+      ]
+    },
+    {
+      "ecosystem": "Maven",
+      "group": "org.ow2.asm",
+      "name": "asm",
+      "version": "9.8",
+      "publisher_pom_licenses": [
+        {
+          "name": "BSD-3-Clause",
+          "url": "https://asm.ow2.io/license.html",
+          "distribution": ""
+        }
+      ],
+      "notice_files": [],
+      "pom_sources": [
+        "https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.8/asm-9.8.pom"
+      ]
+    },
+    {
+      "ecosystem": "Maven",
+      "group": "org.ow2.asm",
+      "name": "asm-commons",
+      "version": "9.8",
+      "publisher_pom_licenses": [
+        {
+          "name": "BSD-3-Clause",
+          "url": "https://asm.ow2.io/license.html",
+          "distribution": ""
+        }
+      ],
+      "notice_files": [],
+      "pom_sources": [
+        "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-commons/9.8/asm-commons-9.8.pom"
+      ]
+    },
+    {
+      "ecosystem": "Maven",
+      "group": "org.ow2.asm",
+      "name": "asm-tree",
+      "version": "9.8",
+      "publisher_pom_licenses": [
+        {
+          "name": "BSD-3-Clause",
+          "url": "https://asm.ow2.io/license.html",
+          "distribution": ""
+        }
+      ],
+      "notice_files": [],
+      "pom_sources": [
+        "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-tree/9.8/asm-tree-9.8.pom"
+      ]
+    },
+    {
+      "ecosystem": "Maven",
+      "group": "org.robolectric",
+      "name": "annotations",
+      "version": "4.16.1",
+      "publisher_pom_licenses": [
+        {
+          "name": "The MIT License",
+          "url": "https://opensource.org/licenses/MIT",
+          "distribution": ""
+        }
+      ],
+      "notice_files": [],
+      "pom_sources": [
+        "https://repo.maven.apache.org/maven2/org/robolectric/annotations/4.16.1/annotations-4.16.1.pom"
+      ]
+    },
+    {
+      "ecosystem": "Maven",
+      "group": "org.robolectric",
+      "name": "junit",
+      "version": "4.16.1",
+      "publisher_pom_licenses": [
+        {
+          "name": "The MIT License",
+          "url": "https://opensource.org/licenses/MIT",
+          "distribution": ""
+        }
+      ],
+      "notice_files": [],
+      "pom_sources": [
+        "https://repo.maven.apache.org/maven2/org/robolectric/junit/4.16.1/junit-4.16.1.pom"
+      ]
+    },
+    {
+      "ecosystem": "Maven",
+      "group": "org.robolectric",
+      "name": "nativeruntime",
+      "version": "4.16.1",
+      "publisher_pom_licenses": [
+        {
+          "name": "The MIT License",
+          "url": "https://opensource.org/licenses/MIT",
+          "distribution": ""
+        }
+      ],
+      "notice_files": [],
+      "pom_sources": [
+        "https://repo.maven.apache.org/maven2/org/robolectric/nativeruntime/4.16.1/nativeruntime-4.16.1.pom"
+      ]
+    },
+    {
+      "ecosystem": "Maven",
+      "group": "org.robolectric",
+      "name": "nativeruntime-dist-compat",
+      "version": "1.0.18",
+      "publisher_pom_licenses": [
+        {
+          "name": "Apache 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0",
+          "distribution": "repo"
+        }
+      ],
+      "notice_files": [],
+      "pom_sources": [
+        "https://repo.maven.apache.org/maven2/org/robolectric/nativeruntime-dist-compat/1.0.18/nativeruntime-dist-compat-1.0.18.pom"
+      ]
+    },
+    {
+      "ecosystem": "Maven",
+      "group": "org.robolectric",
+      "name": "pluginapi",
+      "version": "4.16.1",
+      "publisher_pom_licenses": [
+        {
+          "name": "The MIT License",
+          "url": "https://opensource.org/licenses/MIT",
+          "distribution": ""
+        }
+      ],
+      "notice_files": [],
+      "pom_sources": [
+        "https://repo.maven.apache.org/maven2/org/robolectric/pluginapi/4.16.1/pluginapi-4.16.1.pom"
+      ]
+    },
+    {
+      "ecosystem": "Maven",
+      "group": "org.robolectric",
+      "name": "plugins-maven-dependency-resolver",
+      "version": "4.16.1",
+      "publisher_pom_licenses": [
+        {
+          "name": "The MIT License",
+          "url": "https://opensource.org/licenses/MIT",
+          "distribution": ""
+        }
+      ],
+      "notice_files": [],
+      "pom_sources": [
+        "https://repo.maven.apache.org/maven2/org/robolectric/plugins-maven-dependency-resolver/4.16.1/plugins-maven-dependency-resolver-4.16.1.pom"
+      ]
+    },
+    {
+      "ecosystem": "Maven",
+      "group": "org.robolectric",
+      "name": "resources",
+      "version": "4.16.1",
+      "publisher_pom_licenses": [
+        {
+          "name": "The MIT License",
+          "url": "https://opensource.org/licenses/MIT",
+          "distribution": ""
+        }
+      ],
+      "notice_files": [],
+      "pom_sources": [
+        "https://repo.maven.apache.org/maven2/org/robolectric/resources/4.16.1/resources-4.16.1.pom"
+      ]
+    },
+    {
+      "ecosystem": "Maven",
+      "group": "org.robolectric",
+      "name": "robolectric",
+      "version": "4.16.1",
+      "publisher_pom_licenses": [
+        {
+          "name": "The MIT License",
+          "url": "https://opensource.org/licenses/MIT",
+          "distribution": ""
+        }
+      ],
+      "notice_files": [],
+      "pom_sources": [
+        "https://repo.maven.apache.org/maven2/org/robolectric/robolectric/4.16.1/robolectric-4.16.1.pom"
+      ]
+    },
+    {
+      "ecosystem": "Maven",
+      "group": "org.robolectric",
+      "name": "sandbox",
+      "version": "4.16.1",
+      "publisher_pom_licenses": [
+        {
+          "name": "The MIT License",
+          "url": "https://opensource.org/licenses/MIT",
+          "distribution": ""
+        }
+      ],
+      "notice_files": [],
+      "pom_sources": [
+        "https://repo.maven.apache.org/maven2/org/robolectric/sandbox/4.16.1/sandbox-4.16.1.pom"
+      ]
+    },
+    {
+      "ecosystem": "Maven",
+      "group": "org.robolectric",
+      "name": "shadowapi",
+      "version": "4.16.1",
+      "publisher_pom_licenses": [
+        {
+          "name": "The MIT License",
+          "url": "https://opensource.org/licenses/MIT",
+          "distribution": ""
+        }
+      ],
+      "notice_files": [],
+      "pom_sources": [
+        "https://repo.maven.apache.org/maven2/org/robolectric/shadowapi/4.16.1/shadowapi-4.16.1.pom"
+      ]
+    },
+    {
+      "ecosystem": "Maven",
+      "group": "org.robolectric",
+      "name": "shadows-framework",
+      "version": "4.16.1",
+      "publisher_pom_licenses": [
+        {
+          "name": "The MIT License",
+          "url": "https://opensource.org/licenses/MIT",
+          "distribution": ""
+        }
+      ],
+      "notice_files": [],
+      "pom_sources": [
+        "https://repo.maven.apache.org/maven2/org/robolectric/shadows-framework/4.16.1/shadows-framework-4.16.1.pom"
+      ]
+    },
+    {
+      "ecosystem": "Maven",
+      "group": "org.robolectric",
+      "name": "utils",
+      "version": "4.16.1",
+      "publisher_pom_licenses": [
+        {
+          "name": "The MIT License",
+          "url": "https://opensource.org/licenses/MIT",
+          "distribution": ""
+        }
+      ],
+      "notice_files": [],
+      "pom_sources": [
+        "https://repo.maven.apache.org/maven2/org/robolectric/utils/4.16.1/utils-4.16.1.pom"
+      ]
+    },
+    {
+      "ecosystem": "Maven",
+      "group": "org.robolectric",
+      "name": "utils-reflector",
+      "version": "4.16.1",
+      "publisher_pom_licenses": [
+        {
+          "name": "The MIT License",
+          "url": "https://opensource.org/licenses/MIT",
+          "distribution": ""
+        }
+      ],
+      "notice_files": [],
+      "pom_sources": [
+        "https://repo.maven.apache.org/maven2/org/robolectric/utils-reflector/4.16.1/utils-reflector-4.16.1.pom"
+      ]
+    },
+    {
+      "ecosystem": "Maven",
+      "group": "org.yaml",
+      "name": "snakeyaml",
+      "version": "2.4",
+      "publisher_pom_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt",
+          "distribution": "repo"
+        }
+      ],
+      "notice_files": [],
+      "pom_sources": [
+        "https://repo.maven.apache.org/maven2/org/yaml/snakeyaml/2.4/snakeyaml-2.4.pom"
+      ]
+    }
+  ]
+}
