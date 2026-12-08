@@ -1,5 +1,7 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 
+[English](invariants.en.md) | [Русский](invariants.md)
+
 # Platform Invariants
 
 Traceability chain: Platform charter (internal evidence excluded; see root LIMITATIONS.md) →

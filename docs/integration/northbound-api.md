@@ -1,5 +1,7 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 
+[English](northbound-api.en.md) | [Русский](northbound-api.md)
+
 # Northbound API
 
 ## Реализованный baseline — 2026-12-04

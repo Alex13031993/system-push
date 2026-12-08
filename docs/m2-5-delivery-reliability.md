@@ -1,5 +1,7 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 
+[English](m2-5-delivery-reliability.en.md) | [Русский](m2-5-delivery-reliability.md)
+
 # M2.5: TTL, DEVICE_ACK и повторная доставка
 
 Этот документ описывает inspected server source semantics, не текущий deployment.

@@ -1,5 +1,7 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 
+[English](003-delivery-sequence-scopes.en.md) | [Русский](003-delivery-sequence-scopes.md)
+
 # ADR-003: раздельные области уникальности delivery sequence
 
 - Статус: принято (ACCEPTED пользователем в F2.10).

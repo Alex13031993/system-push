@@ -1,5 +1,7 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 
+[English](northbound-v4.en.md) | [Русский](northbound-v4.md)
+
 # Northbound v4 и Go Backend SDK
 
 Статус: локальная инженерная реализация от 2026-12-03, исходный baseline

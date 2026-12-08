@@ -1,5 +1,7 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 
+[English](public-contracts.en.md) | [Русский](public-contracts.md)
+
 # Public Integration Contracts
 
 ## Цель

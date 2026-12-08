@@ -1,5 +1,7 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 
+[English](api.en.md) | [Русский](api.md)
+
 # HTTP API v1
 
 Все JSON-ответы содержат `Content-Type: application/json`. Идентификаторы —

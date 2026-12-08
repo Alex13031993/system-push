@@ -1,5 +1,7 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 
+[English](001-native-android-transport.en.md) | [Русский](001-native-android-transport.md)
+
 # ADR-001: собственный Android-транспорт
 
 - Статус: принято

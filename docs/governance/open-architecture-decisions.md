@@ -1,5 +1,7 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 
+[English](open-architecture-decisions.en.md) | [Русский](open-architecture-decisions.md)
+
 # Open Architecture Decisions — Package B
 
 Дата: 29.11.2026. B-001–B-013: **OPEN**. F2: **CLOSED** в принятом scope.

@@ -1,5 +1,7 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 
+[English](README.md) | [Русский](README.ru.md)
+
 # System Push
 
 Экспериментальная платформа адресной доставки событий управляемым Android/AOSP-устройствам без обязательного FCM. Сервер Go использует PostgreSQL как durable truth, transactional outbox, NATS JetStream и шлюзы V2. Системный Android service фиксирует inbox до Device ACK; App ACK отдельно. Семантика at-least-once, без гарантии exactly-once side effects.

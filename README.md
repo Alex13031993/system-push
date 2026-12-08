@@ -1,5 +1,7 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 
+[English](README.md) | [Русский](README.ru.md)
+
 # System Push — Experimental Self-Hosted Event Delivery Platform
 
 System Push is an experimental open source release candidate for targeted event delivery to managed Android/AOSP devices without requiring FCM. It combines a Go server, PostgreSQL, NATS JetStream, a device-oriented WebSocket protocol, an Android system service, SDKs and integration examples.
@@ -31,3 +33,12 @@ The root Compose file uses explicitly public development credentials. It binds p
 [Architecture](ARCHITECTURE.md), [protocol](PROTOCOL.md), [build](BUILD.md), [deployment](DEPLOYMENT.md), [integration](INTEGRATION.md), [testing](TESTING.md), [security](SECURITY.md), [limitations](LIMITATIONS.md), [status](STATUS.md), [licensing](LICENSING.md), [dependencies](THIRD_PARTY.md), [Russian overview](README.ru.md).
 
 Historical device scenarios do not qualify this candidate. Linux, Windows and Embedded device implementations are not supplied. Scale, power/radio, Doze, lifecycle interoperability and physical product qualification remain incomplete.
+
+## Detailed documentation in English
+
+The adjacent Russian originals are retained. Each translated document includes an English / Русский switch. Recorded proposals, historical test results, and unresolved decisions retain their original status; localization does not qualify the product or resume development.
+
+- Foundations: [architecture](docs/architecture.en.md), [platform invariants](docs/platform/invariants.en.md), [configuration](docs/configuration.en.md).
+- Interfaces: [HTTP API v1](docs/api.en.md), [device protocol](docs/device-protocol.en.md), [Northbound v4 and Go Backend SDK](docs/northbound-v4.en.md), [delivery reliability](docs/m2-5-delivery-reliability.en.md).
+- Integration: [public contracts](docs/integration/public-contracts.en.md), [Northbound contract](docs/integration/northbound-api.en.md), [event interface](docs/integration/event-interface.en.md), [Android SDK](docs/integration/android-sdk.en.md). Conceptual interfaces retain their proposal status; consult each document's implemented-baseline notes where present.
+- Decisions: [ADR-001](docs/adr/001-native-android-transport.en.md), [ADR-002](docs/adr/002-android-keystore-key-algorithm.en.md), [ADR-003](docs/adr/003-delivery-sequence-scopes.en.md), [ADR-004 — PROPOSED](docs/adr/004-android-transport-security-boundary.en.md), [open decisions](docs/governance/open-architecture-decisions.en.md).

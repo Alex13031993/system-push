@@ -1,5 +1,7 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 
+[English](configuration.en.md) | [Русский](configuration.md)
+
 # Конфигурация
 
 ## API

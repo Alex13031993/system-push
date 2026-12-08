@@ -1,5 +1,7 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 
+[English](device-protocol.en.md) | [Русский](device-protocol.md)
+
 # Протокол устройства
 
 Текущий сервер поддерживает два явно версионированных JSON/WebSocket контракта:

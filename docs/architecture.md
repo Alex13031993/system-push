@@ -1,5 +1,7 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 
+[English](architecture.en.md) | [Русский](architecture.md)
+
 # Архитектура
 
 ## Назначение

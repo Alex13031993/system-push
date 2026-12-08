@@ -16,7 +16,7 @@ Implemented source is distinct from current verification. Earlier P0â€“P5/M2.1â€
 - Linux, Windows and Embedded device implementations are not supplied. Companion/GMS policy values are not evidence of implemented transport providers. OTA/fleet/APEX/M3 directions are proposals/unimplemented, not release features.
 - No running external service is qualified by this export. Infrastructure incident review, offsite backup integrity and coordinated restore remain separate unresolved work.
 
-Open Package B questions are preserved in [the decision register](docs/governance/open-architecture-decisions.md). Public contract text has not been relaxed to turn an unresolved result into PASS. The owner report records actual current command exits and limitations; it is not shipped as raw engineering history.
+Open Package B questions are preserved in [the decision register](docs/governance/open-architecture-decisions.en.md). Public contract text has not been relaxed to turn an unresolved result into PASS. The owner report records actual current command exits and limitations; it is not shipped as raw engineering history.
 
 ## Publication is separate from qualification
 

@@ -1,5 +1,7 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 
+[English](android-sdk.en.md) | [Русский](android-sdk.md)
+
 # Android Partner SDK
 
 ## Реализованный SDK baseline — 2026-12-04

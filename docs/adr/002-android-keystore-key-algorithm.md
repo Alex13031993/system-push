@@ -1,5 +1,7 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 
+[English](002-android-keystore-key-algorithm.en.md) | [Русский](002-android-keystore-key-algorithm.md)
+
 # ADR-002: ECDSA P-256 для installation identity
 
 - Статус: принято

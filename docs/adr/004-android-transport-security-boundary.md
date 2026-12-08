@@ -1,5 +1,7 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 
+[English](004-android-transport-security-boundary.en.md) | [Русский](004-android-transport-security-boundary.md)
+
 # ADR-004: Android Transport C2+ trust and process boundary
 
 - Статус: **PROPOSED**, ожидает явного architecture approval.
